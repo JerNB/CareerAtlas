@@ -1,0 +1,25 @@
+term,issue_type,match_type
+Investment Banking Analyst,likely_role,exact
+Software Engineer,likely_role,exact
+Data Scientist,likely_role,exact
+Data Analyst,likely_role,exact
+Machine Learning Engineer,likely_role,exact
+Associate Systems Engineer,likely_role,exact
+Systems Engineer I,likely_role,exact
+Product Management,likely_role,exact
+Partnerships,likely_role,exact
+Analytics,likely_field_of_study,exact
+Business Analytics,likely_field_of_study,exact
+Data Analytics,likely_field_of_study,exact
+Advanced Analytics,likely_field_of_study,exact
+Content Analytics,likely_field_of_study,exact
+Data and Analytics Lead,likely_role,exact
+Director of Operations,likely_role,exact
+Investor,likely_role,exact
+Intern,likely_role,exact
+Department of,likely_department,contains
+School of,likely_department,contains
+College of,likely_department,contains
+Duke Statistical Science,likely_internal_program,exact
+Statistics,likely_field_of_study,exact
+Data Science,likely_field_of_study,exact

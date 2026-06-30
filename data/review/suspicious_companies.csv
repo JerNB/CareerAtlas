@@ -1,0 +1,93 @@
+company,company_issue_type,count,example_roles,main_industries
+,missing,327,AVP Citigroup; James L. and Elizabeth M. Vincent Professor of Civil and Environmental Engineering; IT Consultant; Quantitative Researcherm Federal Reserve Bank of Atlanta,Unknown; Other; Finance
+Department of Statistics,likely_department,15,"Associate Professor, Virginia Tech; Associate Professor; Associate Professor of Economics; Professor; Professor, Director, Quantitative Life Science Initiative",Higher Education
+Austin,likely_location,12,"Professor and Chair of Statistics and Data Sciences, The University of Texas; Associate Professor, University of Texas; La Quinta Centennial Professor of Statistics, Department of Statistics and Data Sciences, Department of Information, Risk, and Operations Management, The University of Texas; Assistant Professor, Statistics and Machine Learning, The University of Texas; Ph.D. Program, Statistics and Data Sciences, The University of Texas",Higher Education
+Duke Statistical Science,likely_internal_program,6,PhD Student; Master's Student,Graduate Education
+Investment Banking Analyst,likely_role,5,Greenhill; Morgan Stanley; Goldman Sachs; Lazard,Finance
+Statistics,likely_field_of_study,4,"Ph.D. Program, Statistics, Virginia Tech, Blacksburg, VA; Ph.D. Program, Statistics, UC Santa Barbara; Ph.D. Program, Statistics, UCLA",Higher Education
+Department of Mathematical Sciences,likely_department,3,"Professor & Director of Statistics; Assistant Professor, Statistics",Higher Education
+Duke University School of Medicine,likely_department,3,"Biostatistician II; IRB Specialist; Bioinformatician I, Dave Lab",Higher Education; Graduate Education
+Analytics,likely_field_of_study,3,Data Science; Senior Manager; FanDuel,Other; Finance; Sports Analytics
+Data Science,likely_field_of_study,3,Senior Manager; Analyst I,Other
+Affiliate Faculty of the School of Data Science,likely_department,2,Professor of Public Health Sciences,Higher Education
+College of Arts and Sciences,likely_department,2,"Associate Professor and Head of Statistics, Computer Science and Statistics",Higher Education
+Department of Commerce,likely_department,2,"Assistant Professor, Statistics",Higher Education
+Department of Mathematics and Statistics,likely_department,2,Assistant Professor,Higher Education
+Department of Statistics and Actuarial Science,likely_department,2,Associate Professor,Higher Education
+Fox School of Business,likely_department,2,Assistant Professor of Statistical Science,Higher Education
+Georgetown University's McDonough School of Business,likely_department,2,Associate Professor,Higher Education
+Harvard T.H. Chan School of Public Health,likely_department,2,"Senior Biostatistician, Biogen, ; Doctoral Researcher; Assistant Professor, Biostatistics",Higher Education
+ISEG-School of Economics and Management,likely_department,2,Associate Professor,Higher Education
+Icahn School of Medicine at Mount Sinai,likely_department,2,Assistant Professor,Higher Education
+Institute for Social Research,likely_department,2,Research Associate Professor (with tenure),Higher Education
+McAnulty College and Graduate School of Liberal Arts,likely_department,2,Associate Dean/Associate Professor,Higher Education
+Medical College of Wisconsin,likely_department,2,Associate Professor,Higher Education
+School of Economics,likely_department,2,Associate Professor,Higher Education
+The College of William and Mary,likely_department,2,"COO and Principal Statistician, Incogen, Inc., Lecturer",Higher Education
+Yale School of Medicine,likely_department,2,Assistant Professor,Higher Education
+Data Analytics,likely_field_of_study,2,Manager; Assistant Vice President,Other
+Berry Consultant,likely_role,2,Statistical Scientist,Consulting
+Data Scientist,likely_role,2,Technical Consultant,Consulting
+Investment Banking Associate,likely_role,2,Morgan Stanley; HSBC,Finance
+College of Agriculture and Life Sciences,likely_department,1,"Professor, Dept. of Plant Biology",Higher Education
+Colorado School of Public Health,likely_department,1,Associate Professor,Higher Education
+Department of (B&B)Biostatistics and Bioinformatics,likely_department,1,Associate Professor,Higher Education
+Department of Biostatistics & Computational Biology. University of Rochester School of Medicine and Dentistry,likely_department,1,PhD Student,Graduate Education
+Department of Business Administration,likely_department,1,"Assistant Professor, Political Sciences",Higher Education
+Department of Human Genetics,likely_department,1,Assistant Professor,Higher Education
+Department of Neurobiology,likely_department,1,Research Technician II,Higher Education
+Department of Politics,likely_department,1,Assistant Professor,Higher Education
+Department of Sociology and the Population Research Institute (DuPRI),likely_department,1,Professor,Higher Education
+Department of Statistics and Actuarial Sciences,likely_department,1,Assistant Professor,Higher Education
+Duke Institute for Health Innovation,likely_department,1,Data Science Lead,Research
+Fuqua School of Business,likely_department,1,Ph.D. Program,Higher Education
+Icahn School of Medicine,likely_department,1,Data Science Analyst I,Higher Education
+Institute for Policy Integrity,likely_department,1,Legal Fellow,Higher Education
+J. William Fulbright College of Arts & Sciences,likely_department,1,"Associate Professor, Mathematical Sciences",Higher Education
+Joint appointment in the McCombs School of Business and the Department of Statistics & Data Sciences,likely_department,1,Associate Professor,Higher Education
+MPP Student in Ford School of Public Policy,likely_department,1,University of Michigan-Rackham Graduate School,Higher Education
+Metropolitan College of New York,likely_department,1,Assistant Professor,Higher Education
+NC School of Science and Mathematics,likely_department,1,Instructor of Mathematics,Higher Education
+NYU Hansjörg Wyss Department of Plastic Surgery,likely_department,1,Medical Resident,Healthcare / Biotech
+Paul G. Allen School of Computer Science and Engineering and Department of Statistics,likely_department,1,Professor,Higher Education
+Rollins School of Public Health,likely_department,1,"Ph.D. Program, Biostatistics",Higher Education
+School of Forest Resources & Conservation,likely_department,1,Assistant Professor,Higher Education
+School of Informatics,likely_department,1,Associate Professor,Higher Education
+School of Mathematical & Statistical Science,likely_department,1,Adjunct Faculty,Higher Education
+School of Mathematics,likely_department,1,Member,Higher Education
+School of Political Science and Economics,likely_department,1,Assistant Professor,Higher Education
+School of Public Health,likely_department,1,"Associate Professor, Biostatistics",Higher Education
+The Center for Social Media and Politics,likely_department,1,Postdoctoral Associate,Higher Education
+UC Berkeley School of Information,likely_department,1,"Indo-Pacific Field Consultant, Impl. Project, Okinawa, Japan, ; Data Science Graduate Student",Higher Education
+University of Rochester's Simon School of Business Administration,likely_department,1,Ph.D. (Finance),Higher Education
+Yale School of Management,likely_department,1,MBA,Graduate Education
+Advanced Analytics,likely_field_of_study,1,Senior Scientist,Other
+Biostatistics,likely_field_of_study,1,Sr. Scientist,Healthcare / Biotech
+Business Analytics,likely_field_of_study,1,Master's Program,Graduate Education
+Computer Science,likely_field_of_study,1,PhD student,Graduate Education
+Content Analytics,likely_field_of_study,1,Data Scientist,Other
+Beijing,likely_location,1,"Meituan, Beijing, China",Other
+Analytics Consultant,likely_role,1,Wells Fargo,Consulting
+Analytics Manager,likely_role,1,LiveRamp,Other
+Analytics and Actuarial Director,likely_role,1,Synchrono Group,Other
+Associate Professor and Director LISA (Laboratory for Interdisciplinary Statistical Analysis),likely_role,1,University of Colorado Boulder,Higher Education
+Associate Professor and Director of LISA (Laboratory for Interdisciplinary Statistical Analysis),likely_role,1,University of Colorado Boulder,Higher Education
+Associate Systems Engineer,likely_role,1,SAS,Other
+Corporate Banking Analyst,likely_role,1,Citi,Finance
+Data Analyst Academy,likely_role,1,IQVIA,Other
+Data and Analytics Lead,likely_role,1,Impact Travel Alliance,Other
+Director of Operations,likely_role,1,"Owner, Director of Operations, Run 4 Seventy-Five",Other
+Group Product Manager,likely_role,1,YouTube,Other
+Healthcare Investment Banking Analyst,likely_role,1,J.P. Morgan,Finance
+Intern,likely_role,1,Quantitative Risk Management,Finance
+Investor,likely_role,1,TA Associates,Other
+Partnerships,likely_role,1,Monetization Analyst,Other
+Ph.D. Program,likely_role,1,Johns Hopkins Whiting School of Engineering,Higher Education
+Portfolio Manager,likely_role,1,Senior Research Scientist,Other
+Product Management,likely_role,1,Director,Other
+Senior Business Intelligence Analytics Analyst,likely_role,1,Carnival Cruise Lines,Other
+Sr. Director of Analytics,likely_role,1,VISA,Other
+Systems Engineer I,likely_role,1,Honeywell,Other
+Technical Program Manager,likely_role,1,Director,Other
+EY,uncertain,1,Senior HR Reporting Analyst,Other
+MA,uncertain,1,"Senior Associate Consultant, Bain & Company in Boston",Consulting

@@ -1,0 +1,23 @@
+role,role_issue_type,role_category,count,example_companies,main_industries
+,missing,Unknown,314,,Unknown; Other; Technology
+Analyst,too_generic,Other,17,Data and Policy; Marketing Science; Huatai Securities Company; Advanced Scouting; The Icebox Cool Stuff,Finance; Other; Sports Analytics
+Associate,too_generic,Other,15,Analytics Specialist; Morgan Stanley Expansion Capital; Hellman & Friedman; TPG Sixth Street Partners; Denham Capital,Consulting; Finance; Other
+Director,too_generic,Other,7,Cleveland Indians; BlackRock; Comscore Inc.; Investment Banking; Finance & Strategy,Finance; Other; Sports Analytics
+Manager,too_generic,Other,5,Decision Scientist; Mirae Asset Global Investments; Business Strategy & Analytics; Data Analytics; Capital One,Finance; Other
+Intern,too_generic,Other,4,Legal and Compliance; ACQUCO; Meta; Baseball Research and Development,Finance; Other; Technology
+"La Quinta Centennial Professor of Statistics, Department of Statistics and Data Sciences, Department of Information, Risk, and Operations Management, The University of Texas",likely_department,Data Science / Machine Learning,3,Austin,Higher Education
+Vice President,too_generic,Other,3,HSBC; CITIC Securities Company Limited; Ampersand Capital Partners,Finance
+Goldman Sachs,likely_company,Other,2,Investment Banking Analyst,Finance
+Morgan Stanley,likely_company,Other,2,Investment Banking Associate; Investment Banking Analyst,Finance
+University of Colorado Boulder,likely_school,Other,2,Associate Professor and Director of LISA (Laboratory for Interdisciplinary Statistical Analysis); Associate Professor and Director LISA (Laboratory for Interdisciplinary Statistical Analysis),Higher Education
+Google,likely_company,Other,1,Business Intelligence & Analytics,Technology
+J.P. Morgan,likely_company,Other,1,Healthcare Investment Banking Analyst,Finance
+"Assistant Professor, Department of Statistics and Data Sciences, University of Texas",likely_department,Data Science / Machine Learning,1,Austin,Higher Education
+Associate Professor in the Department of Statistics,likely_department,Academia / Research,1,Universidad Federal de Minas Gerais,Higher Education
+College of Medicine MD/Ph.D. Program,likely_department,Graduate Study,1,Ohio State University,Higher Education
+Johns Hopkins Whiting School of Engineering,likely_department,Other,1,Ph.D. Program,Higher Education
+"Postdoctoral Fellow, Department of Statistics and Data Sciences, University of Texas",likely_department,Data Science / Machine Learning,1,Austin,Higher Education
+"Teaching Assistant, Department of Statistics, University of Illinois",likely_department,Other,1,Urbana-Champaign,Higher Education
+"Associate Professor, University of Texas",likely_school,Academia / Research,1,Austin,Higher Education
+"PhD Student, University of Toronto",likely_school,Graduate Study,1,Statistics Department,Graduate Education
+University of Michigan-Rackham Graduate School,likely_school,Other,1,MPP Student in Ford School of Public Policy,Higher Education

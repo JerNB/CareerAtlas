@@ -1,0 +1,630 @@
+company,count,count_recent_undergrad,main_industries,main_role_categories
+Meta,28,10,Technology,Data Science / Machine Learning; Software Engineering; Academia / Research
+Google,27,8,Technology,Data Science / Machine Learning; Software Engineering; Other
+Duke University,22,6,Higher Education,Graduate Study; Academia / Research; Other
+Amazon,14,1,Technology,Academia / Research; Software Engineering; Other
+Texas A&M University,12,0,Higher Education,Academia / Research
+Capital One,11,2,Finance,Data Science / Machine Learning; Quant / Trading; Consulting / Strategy
+University of Washington,9,2,Higher Education,Academia / Research; Graduate Study
+Stanford University,8,2,Higher Education,Academia / Research; Other; Graduate Study
+Apple,8,1,Technology,Data Science / Machine Learning; Academia / Research; Software Engineering
+Microsoft,7,6,Technology,Software Engineering; Data Science / Machine Learning; Product / Business
+McKinsey & Company,7,4,Consulting,Consulting / Strategy; Data Science / Machine Learning; Other
+Boston Consulting Group,7,3,Consulting,Consulting / Strategy; Data Science / Machine Learning; Other
+LinkedIn,7,0,Technology,Data Science / Machine Learning; Academia / Research; Software Engineering
+University of California,7,0,Higher Education,Academia / Research; Graduate Study; Data Science / Machine Learning
+2nd Order Solutions,6,1,Consulting,Data Science / Machine Learning; Other; Consulting / Strategy
+Two Sigma,6,0,Finance,Quant / Trading; Finance / Banking
+IBM,5,3,Technology,Data Science / Machine Learning; Software Engineering
+Deloitte,5,2,Consulting,Other; Consulting / Strategy
+Morgan Stanley,5,2,Finance,Other; Quant / Trading
+Spotify,5,1,Technology,Data Science / Machine Learning; Software Engineering
+Berry Consultants,5,0,Consulting; Healthcare / Biotech,Academia / Research
+Indeed,5,0,Other; Healthcare / Biotech,Academia / Research; Data Science / Machine Learning
+Indiana University Bloomington,5,0,Higher Education,Academia / Research
+Wells Fargo,5,0,Other; Finance; Healthcare / Biotech,Data Science / Machine Learning; Quant / Trading
+Bloomberg,4,2,Media,Software Engineering; Other; Data Science / Machine Learning
+BlackRock,4,1,Finance,Other; Quant / Trading
+Uber,4,1,Technology,Data Science / Machine Learning; Other; Software Engineering
+84.51°,4,0,Other,Academia / Research
+Adobe,4,0,Technology,Data Science / Machine Learning
+Alibaba Group,4,0,Other,Data Science / Machine Learning; Other
+ByteDance,4,0,Technology,Data Science / Machine Learning; Academia / Research; Consulting / Strategy
+Florida State University,4,0,Higher Education,Academia / Research; Graduate Study
+Netflix,4,0,Technology,Data Science / Machine Learning
+Pinterest,4,0,Technology,Other; Product / Business
+University of Michigan,4,0,Higher Education,Academia / Research; Graduate Study; Biostatistics / Healthcare Analytics
+Wake Forest University,4,0,Higher Education,Academia / Research
+Accenture,3,3,Consulting,Consulting / Strategy; Other
+Bain & Company,3,3,Consulting,Consulting / Strategy; Other
+Palantir Technologies,3,3,Technology,Other; Software Engineering
+AWS,3,2,Technology,Academia / Research; Consulting / Strategy; Other
+Cohere,3,2,Technology,Other; Data Science / Machine Learning
+Booz Allen Hamilton,3,1,Consulting,Data Science / Machine Learning
+Harvard University,3,1,Higher Education,Graduate Study
+JPMorgan Chase,3,1,Finance,Quant / Trading; Other
+University of North Carolina,3,1,Higher Education,Academia / Research; Graduate Study
+Airbnb,3,0,Technology,Data Science / Machine Learning; Software Engineering
+Autodesk,3,0,Other,Data Science / Machine Learning
+Citadel,3,0,Finance,Quant / Trading; Software Engineering
+Citadel Securities,3,0,Finance,Quant / Trading
+Democratic National Committee,3,0,Government / Public Sector,Data Science / Machine Learning; Other
+FDA,3,0,Other,Academia / Research
+LLC,3,0,Other; Finance,Consulting / Strategy; Other; Quant / Trading
+University of Pennsylvania,3,0,Higher Education,Academia / Research
+Virginia Commonwealth University,3,0,Higher Education,Academia / Research
+Virginia Tech,3,0,Higher Education,Academia / Research
+Bank of America,2,2,Finance,Other; Finance / Banking
+DUMAC,2,2,Finance,Finance / Banking
+Expedia Group,2,2,Technology,Product / Business
+Goldman Sachs,2,2,Finance,Other
+Mastercard Data & Services,2,2,Consulting,Consulting / Strategy; Software Engineering
+One Rock Capital Partners,2,2,Finance,Other; Finance / Banking
+Optum,2,2,Healthcare / Biotech,Software Engineering; Data Science / Machine Learning
+Audible,2,1,Technology,Data Science / Machine Learning; Product / Business
+Capital Group,2,1,Finance,Other; Software Engineering
+Citi,2,1,Finance,Other; Quant / Trading
+Columbia Business School,2,1,Higher Education; Graduate Education,Graduate Study; Other
+DraftKings,2,1,Sports Analytics,Other; Data Science / Machine Learning
+Emory University,2,1,Higher Education,Graduate Study
+Fidelity Investments,2,1,Finance,Data Science / Machine Learning; Consulting / Strategy
+Flatiron Health,2,1,Healthcare / Biotech,Data Science / Machine Learning
+HSBC,2,1,Finance,Other
+Oracle,2,1,Technology,Software Engineering; Data Science / Machine Learning
+AstraZeneca,2,0,Healthcare / Biotech,Consulting / Strategy
+Baruch College,2,0,Higher Education,Academia / Research
+Bayer,2,0,Other,Other
+Brigham Young University,2,0,Higher Education,Academia / Research
+Brown University,2,0,Higher Education,Academia / Research
+Centers for Disease Control and Prevention,2,0,Other,Academia / Research
+Charles Schwab Investment Management,2,0,Finance,Other
+China Novartis Institutes of Biomedical Research,2,0,Research,Academia / Research
+Citadel Capital Management,2,0,Finance,Quant / Trading
+Cleveland Indians,2,0,Sports Analytics; Other,Other
+Climate & Global Dynamics Laboratory,2,0,Research,Academia / Research
+Colorado State University,2,0,Higher Education,Graduate Study; Academia / Research
+Columbia University,2,0,Graduate Education; Higher Education,Graduate Study; Academia / Research
+DNB,2,0,Other,Other
+Data Science Institute,2,0,Higher Education,Academia / Research
+Dell Technologies,2,0,Other,Data Science / Machine Learning; Other
+Drexel University,2,0,Higher Education,Academia / Research
+Duke Molecular Physiology Institute,2,0,Research,Academia / Research
+Duke Social Science Research Institute and Statistical Science,2,0,Higher Education,Academia / Research
+Economics Department,2,0,Higher Education,Graduate Study
+Einstein's Workshop,2,0,Consulting,Consulting / Strategy
+Federal University of Minas Gerais,2,0,Higher Education,Academia / Research
+Fosun Group,2,0,Other,Other
+Geico,2,0,Other,Other
+Genentech,2,0,Healthcare / Biotech,Academia / Research
+Head of Data and Decision Sciences Group Insper Institute of Education and Research,2,0,Higher Education,Academia / Research
+Hortifrut,2,0,Other,Data Science / Machine Learning
+Housecall Pro,2,0,Other,Data Science / Machine Learning
+In4mation Insights,2,0,Other; Technology,Other
+Instacart,2,0,Other,Other; Consulting / Strategy
+Institute of Economic Research,2,0,Higher Education,Academia / Research
+Internal Revenue Service (IRS),2,0,Finance; Other,Academia / Research
+Invafresh,2,0,Other,Other
+Iowa State University,2,0,Higher Education,Academia / Research; Graduate Study
+Italian National Research Council in Milano,2,0,Government / Public Sector,Academia / Research
+Johns Hopkins University,2,0,Higher Education,Academia / Research; Graduate Study
+Kepos Capital,2,0,Finance,Quant / Trading; Finance / Banking
+Kirkland & Ellis,2,0,Other,Other
+Kuang-Chi Institute of Advance Technology,2,0,Research,Other
+Liberty Mutual,2,0,Other,Other; Data Science / Machine Learning
+Los Alamos National Laboratory,2,0,Research,Academia / Research
+Los Angeles Dodgers,2,0,Finance,Quant / Trading
+Merck,2,0,Other,Data Science / Machine Learning; Academia / Research
+Middlebury College (Vermont),2,0,Higher Education,Academia / Research
+NEC Laboratories America Inc,2,0,Other,Other
+NORC,2,0,Higher Education,Academia / Research
+National University of Singapore,2,0,Higher Education,Graduate Study; Academia / Research
+Neuberger Berman Investment Advisors,2,0,Technology,Data Science / Machine Learning
+North Carolina State University,2,0,Higher Education,Other; Graduate Study
+Players Lounge,2,0,Other,Data Science / Machine Learning
+Purdue University,2,0,Graduate Education; Higher Education,Graduate Study; Academia / Research
+RTI International,2,0,Government / Public Sector; Higher Education,Academia / Research; Data Science / Machine Learning
+Retired - from Equities Quantitative Strategies Group,2,0,Other,Other
+Rice University,2,0,Higher Education,Graduate Study; Academia / Research
+SAS,2,0,Healthcare / Biotech; Other,Academia / Research; Data Science / Machine Learning
+Sandia National Laboratories,2,0,Government / Public Sector; Higher Education,Other
+Siteman Cancer Center (SCC) Biostatistics Shared Resource,2,0,Higher Education,Academia / Research
+Social & Scientific Systems,2,0,Other,Other
+Statistics Department,2,0,Higher Education; Graduate Education,Graduate Study
+Susquehanna International Group,2,0,Finance,Quant / Trading
+Tencent,2,0,Other,Other; Software Engineering
+Two Chairs,2,0,Finance; Other,Data Science / Machine Learning
+UC Santa Barbara,2,0,Higher Education,Academia / Research
+UCL,2,0,Higher Education,Academia / Research
+UCLA,2,0,Other; Higher Education,Other; Academia / Research
+USAA,2,0,Other,Consulting / Strategy
+Undergraduate Data Analytics Major,2,0,Higher Education,Academia / Research
+University College London,2,0,Higher Education,Academia / Research
+University of Harvard University,2,0,Higher Education,Academia / Research
+University of Iowa,2,0,Higher Education,Academia / Research
+University of Melbourne,2,0,Higher Education,Academia / Research
+University of Notre Dame,2,0,Higher Education,Other
+University of Southern California,2,0,Higher Education,Graduate Study; Academia / Research
+Upstart,2,0,Finance,Data Science / Machine Learning; Academia / Research
+Vassar College,2,0,Higher Education,Academia / Research
+Waymo,2,0,Technology,Data Science / Machine Learning
+Weill Cornell Medicine,2,0,Healthcare / Biotech,Data Science / Machine Learning
+Xometry,2,0,Other,Data Science / Machine Learning
+Yale,2,0,Higher Education,Other
+(17D),1,1,Other,Other
+AI/Research Group,1,1,Technology,Product / Business
+AT&T,1,1,Technology,Data Science / Machine Learning
+Acquisition Algorithms,1,1,Other,Data Science / Machine Learning
+All Native Group,1,1,Government / Public Sector,Data Science / Machine Learning
+Allstate,1,1,Finance,Finance / Banking
+Ally,1,1,Finance,Other
+Ambarele,1,1,Graduate Education,Software Engineering
+Amity Search Partners,1,1,Finance,Other
+Amperity,1,1,Technology,Software Engineering
+Applied Intuition,1,1,Technology,Software Engineering
+Arizona Health Care Cost Containment Systems,1,1,Healthcare / Biotech,Other
+Atlassian,1,1,Technology,Software Engineering
+BC Partners,1,1,Finance,Other
+Baltimore Ravens,1,1,Sports Analytics,Other
+Balyasny Asset Management,1,1,Finance,Quant / Trading
+Bank of America Merrill Lynch,1,1,Finance,Other
+Barclays Corporate & Investment Bank,1,1,Finance,Other
+Baseball Research and Development,1,1,Sports Analytics,Other
+Bernhardt Biogeochemistry Lab,1,1,Other,Academia / Research
+Big League Advantage,1,1,Sports Analytics,Data Science / Machine Learning
+Blackstone,1,1,Finance,Other
+Bridgewater Associates,1,1,Finance,Other
+CF Benchmarks,1,1,Finance,Product / Business
+CUCollaborate,1,1,Technology,Data Science / Machine Learning
+Calm,1,1,Technology,Data Science / Machine Learning
+Chainalysis,1,1,Technology,Product / Business
+Church & Dwight Co.,1,1,Other,Data Science / Machine Learning
+Cognizant,1,1,Healthcare / Biotech,Other
+Coinbase,1,1,Finance,Data Science / Machine Learning
+Coleridge Initiative,1,1,Research,Academia / Research
+Columbia University New York,1,1,Graduate Education,Graduate Study
+Comcast,1,1,Media,Other
+Confluent,1,1,Technology,Software Engineering
+Cornerstone Research,1,1,Consulting,Other
+Costello Medical,1,1,Healthcare / Biotech,Academia / Research
+Coursera,1,1,Technology,Data Science / Machine Learning
+Credit Suisse,1,1,Finance,Finance / Banking
+Databricks,1,1,Technology,Software Engineering
+Dean and Company,1,1,Consulting,Other
+DocPlanner,1,1,Healthcare / Biotech,Data Science / Machine Learning
+Duke Global Neurosurgery and Neurobiology,1,1,Other,Other
+Duke University Faculty Learning Community,1,1,Higher Education,Other
+Duolingo,1,1,Technology,Software Engineering
+Eastdil Secured,1,1,Finance,Other
+Empower,1,1,Sports Analytics,Data Science / Machine Learning
+Energy and Environment Lab,1,1,Higher Education,Quant / Trading
+EyeHealth Northwest,1,1,Healthcare / Biotech,Other
+Farmer's Fridge,1,1,Other,Data Science / Machine Learning
+Freewheel,1,1,Technology,Software Engineering
+GTCR LLC,1,1,Finance,Finance / Banking
+Guidehouse,1,1,Consulting,Consulting / Strategy
+Hartford,1,1,Finance,Finance / Banking
+Harvard Medical School,1,1,Higher Education,Other
+HiLabs,1,1,Healthcare / Biotech,Data Science / Machine Learning
+Houston Astros,1,1,Sports Analytics,Other
+Humanitru,1,1,Technology,Other
+IMC Trading,1,1,Finance,Quant / Trading
+Industrial Engineering and Operations,1,1,Graduate Education,Graduate Study
+Instawork,1,1,Technology,Product / Business
+Investments & Capital Markets Division,1,1,Finance,Finance / Banking
+J.D. Candidate. Columbia Law School,1,1,Higher Education,Other
+Jane Street Trading,1,1,Finance,Quant / Trading
+Lead Edge Capital,1,1,Finance,Other
+Left Lane Capital,1,1,Finance,Other
+Lockheed Martin,1,1,Technology,Software Engineering
+Lyft,1,1,Technology,Software Engineering
+Major Food Group,1,1,Other,Other
+Market Access and Strategy,1,1,Healthcare / Biotech,Consulting / Strategy
+Massachusetts Institute of Technology,1,1,Research,Graduate Study
+McKinsey Analytics,1,1,Sports Analytics,Data Science / Machine Learning
+McKinsey Company,1,1,Consulting,Consulting / Strategy
+Megers & Acquisitions,1,1,Finance,Finance / Banking
+Millennium,1,1,Finance,Other
+NYC,1,1,Consulting,Consulting / Strategy
+New York Life Ins. Co,1,1,Finance,Other
+NoviSci,1,1,Healthcare / Biotech,Data Science / Machine Learning
+Oak Hill Advisors,1,1,Finance,Finance / Banking
+Oliver Wyman,1,1,Finance,Quant / Trading
+Optiver,1,1,Technology,Software Engineering
+Oregon Health & Science University,1,1,Higher Education,Data Science / Machine Learning
+Oscar Health,1,1,Healthcare / Biotech,Data Science / Machine Learning
+Oway,1,1,Other,Other
+Perella Weinberg Partners,1,1,Finance,Finance / Banking
+Pittsburgh Pirates,1,1,Sports Analytics,Other
+Planner/Behavior Prediction,1,1,Other,Data Science / Machine Learning
+Point72,1,1,Finance,Data Science / Machine Learning
+Preventa Medical Corporation,1,1,Healthcare / Biotech,Data Science / Machine Learning
+Quartz State Legislator Research Team,1,1,Government / Public Sector,Other
+Riverstone Logistics,1,1,Other,Data Science / Machine Learning
+RobustWealth,1,1,Finance,Quant / Trading
+SKIM,1,1,Consulting,Quant / Trading
+Safran Aero Composite,1,1,Other,Data Science / Machine Learning
+Schonfeld,1,1,Technology,Software Engineering
+Seattle Seahawks,1,1,Sports Analytics,Quant / Trading
+Sinilux,1,1,Technology,Data Science / Machine Learning
+Snowflake,1,1,Technology,Software Engineering
+Softheon,1,1,Technology,Software Engineering
+SpectraCell Laboratories,1,1,Healthcare / Biotech,Other
+Structured Credit Trading,1,1,Finance,Other
+Summit Consulting,1,1,Consulting,Other
+Systems,1,1,Finance,Graduate Study
+TKK d.o.o.,1,1,Technology,Other
+Temple Hill Entertainment,1,1,Media,Other
+The Boston Consulting Group (BCG),1,1,Consulting,Other
+The Duke Human Vaccine Institute,1,1,Research,Other
+The George Washington University Law School,1,1,Higher Education,Other
+The Trade Desk,1,1,Technology,Software Engineering
+The William Warren Group,1,1,Other,Data Science / Machine Learning
+Thomson Reuters,1,1,Media,Data Science / Machine Learning
+Translational Analytics and Informatics,1,1,Other,Data Science / Machine Learning
+Truist,1,1,Finance,Data Science / Machine Learning
+U.S. Digital Corps,1,1,Government / Public Sector,Other
+University of Chicago,1,1,Higher Education,Academia / Research
+University of Illinois Urbana-Champaign,1,1,Graduate Education,Graduate Study
+University of NC,1,1,Higher Education,Other
+University of Sydney,1,1,Higher Education,Graduate Study
+Vox Media,1,1,Media,Other
+Watershed,1,1,Technology,Software Engineering
+Wharton Real Estate Department,1,1,Higher Education,Quant / Trading
+Yale University,1,1,Graduate Education,Data Science / Machine Learning
+YouTube,1,1,Technology,Software Engineering
+Zhongzhi Enterprise Group Co.,1,1,Finance,Other
+fluExclusive,1,1,Healthcare / Biotech,Data Science / Machine Learning
+ACQUCO,1,0,Other,Other
+AIA,1,0,Finance,Quant / Trading
+Ab Initio,1,0,Consulting,Consulting / Strategy
+AbbVie,1,0,Healthcare / Biotech,Other
+Advanced Scouting,1,0,Sports Analytics,Other
+Aetna,1,0,Healthcare / Biotech,Finance / Banking
+Affordability Governance & Execution,1,0,Other,Other
+Aix-Marseille University in France,1,0,Higher Education,Academia / Research
+Akamai Technologies,1,0,Other,Data Science / Machine Learning
+Akami Technologies,1,0,Other,Data Science / Machine Learning
+Alaska Airlines,1,0,Other,Other
+Albany NY,1,0,Healthcare / Biotech,Other
+Alexa AI,1,0,Other,Academia / Research
+Amazon Alexa,1,0,Technology,Product / Business
+Amazon India,1,0,Technology,Data Science / Machine Learning
+American Credit Acceptance,1,0,Other,Consulting / Strategy
+Ampersand Capital Partners,1,0,Finance,Other
+Analytics Software Tester,1,0,Research,Other
+Analytics Specialist,1,0,Consulting,Other
+Apostle,1,0,Other,Other
+Apple AI/ML Group,1,0,Technology,Data Science / Machine Learning
+Aqua Selection Capital Management,1,0,Finance,Quant / Trading
+Arch Insurance Group,1,0,Technology,Software Engineering
+Arizona State University,1,0,Higher Education,Academia / Research
+Ascendis Pharma,1,0,Healthcare / Biotech,Biostatistics / Healthcare Analytics
+Ashoka Trust for Research in Ecology and the Environment,1,0,Other,Other
+Atomic,1,0,Other,Other
+BMW,1,0,Other,Data Science / Machine Learning
+BNY Mellon,1,0,Other,Product / Business
+Bain and Company,1,0,Consulting,Data Science / Machine Learning
+Battelle,1,0,Other,Data Science / Machine Learning
+Bayer Crop Science,1,0,Other,Other
+Beijing Institute of Collaborative Innovation,1,0,Research,Other
+Belvedere Trading,1,0,Finance,Quant / Trading
+Berkeley Lab,1,0,Research,Academia / Research
+Betty Crocker,1,0,Higher Education,Other
+Biogen,1,0,Other,Data Science / Machine Learning
+Biomedical start-up named Apostle in San Jose,1,0,Healthcare / Biotech,Other
+Blue Cross Blue Shield of California,1,0,Media,Consulting / Strategy
+Bocconi University,1,0,Higher Education,Academia / Research
+Bodygram,1,0,Other,Other
+Boston Celtics,1,0,Higher Education,Product / Business
+Brookfield Public Securities,1,0,Finance,Quant / Trading
+Business Intelligence & Analytics,1,0,Technology,Other
+Business Strategy & Analytics,1,0,Finance,Other
+CEO,1,0,Other,Other
+CITIC Securities Company Limited,1,0,Finance,Other
+CMC Capital Partners,1,0,Finance,Other
+CSL Behring,1,0,Other,Academia / Research
+CVSHealth,1,0,Healthcare / Biotech,Finance / Banking
+Calico Life Sciences,1,0,Healthcare / Biotech,Biostatistics / Healthcare Analytics
+Capital One Finance,1,0,Finance,Finance / Banking
+Caravan Health,1,0,Healthcare / Biotech,Academia / Research
+Carbon Containment Lab,1,0,Consulting,Consulting / Strategy
+Cardno ENTRIX,1,0,Consulting,Consulting / Strategy
+Carnival Cruise Lines,1,0,Other,Other
+Case Western Reserve University,1,0,Higher Education,Academia / Research
+Census Bureau,1,0,Other,Academia / Research
+Central South University,1,0,Higher Education,Academia / Research
+Century Health,1,0,Healthcare / Biotech,Other
+Charter Communications,1,0,Other,Data Science / Machine Learning
+Chennai Mathematical Institute,1,0,Higher Education,Academia / Research
+Chief Data Analytics Officer,1,0,Other,Other
+Cigna,1,0,Healthcare / Biotech,Other
+Co-Founder Basis,1,0,Other,Other
+Compass,1,0,Other,Data Science / Machine Learning
+Comscore Inc.,1,0,Other,Other
+Concho,1,0,Other,Data Science / Machine Learning
+Conduct Analytics & Reporting,1,0,Consulting,Data Science / Machine Learning
+Covar,1,0,Other,Data Science / Machine Learning
+Cubist Systematic Strategies,1,0,Finance,Quant / Trading
+Culdesac Temp,1,0,Other,Other
+DLH Corporation,1,0,Other,Other
+DNC,1,0,Other,Data Science / Machine Learning
+Dana-Farber Cancer Institute,1,0,Research,Other
+Dartmouth College,1,0,Graduate Education,Graduate Study
+Data Analysis,1,0,Finance,Other
+Data Analytics Specialist,1,0,Consulting,Consulting / Strategy
+Data and Policy,1,0,Other,Other
+Dataiku,1,0,Other,Data Science / Machine Learning
+Decision Scientist,1,0,Other,Other
+DeepHealth,1,0,Technology,Software Engineering
+Deloitte & Touche LLC,1,0,Consulting,Consulting / Strategy
+Deloitte Consulting,1,0,Finance,Consulting / Strategy
+Denham Capital,1,0,Finance,Other
+Descartes Labs,1,0,Other,Other
+Detroit Tiger,1,0,Sports Analytics,Product / Business
+Didi,1,0,Other,Data Science / Machine Learning
+Duke Biostatistics & Bioinformatics Department,1,0,Healthcare / Biotech,Academia / Research
+Duke Cancer Center,1,0,Other,Other
+Duke Computer Science,1,0,Higher Education,Graduate Study
+Duke University Statistical Science,1,0,Graduate Education,Graduate Study
+EECS,1,0,Graduate Education,Graduate Study
+EPA/UNC Chapel Hill,1,0,Government / Public Sector,Other
+Ecole Polytechnique Federale de Lausaunne,1,0,Research,Academia / Research
+Ekimetrics,1,0,Consulting,Consulting / Strategy
+Electronic Arts,1,0,Other,Product / Business
+Emory University - Goizueta Business School,1,0,Higher Education,Graduate Study
+Envestnet,1,0,Other,Other
+FJA-US,1,0,Other,Data Science / Machine Learning
+Facebook AI Research,1,0,Technology,Other
+Facebook Marketing R&D,1,0,Technology,Academia / Research
+Facebook Singapore,1,0,Technology,Other
+Faire,1,0,Other,Data Science / Machine Learning
+FanDuel,1,0,Sports Analytics,Other
+FathomAl,1,0,Other,Data Science / Machine Learning
+Fazz,1,0,Other,Product / Business
+FedEx Dataworks,1,0,Other,Data Science / Machine Learning
+Federal Reserve Bank of Atlanta,1,0,Finance,Quant / Trading
+Federal Reserve Board,1,0,Government / Public Sector,Other
+Field Results Group,1,0,Finance,Other
+Finance & Strategy,1,0,Finance,Other
+Financial Accounting Advisory Services,1,0,Other,Other
+Firefly Lab,1,0,Other,Other
+Forecasting Analytics,1,0,Healthcare / Biotech,Data Science / Machine Learning
+Fred Hutch,1,0,Other,Academia / Research
+GM Financial,1,0,Other,Data Science / Machine Learning
+Genworth Mortgage Insurance,1,0,Other,Data Science / Machine Learning
+Geometric Data Analytics,1,0,Other,Data Science / Machine Learning
+George Washington University,1,0,Higher Education,Other
+Georgetown University,1,0,Higher Education,Academia / Research
+Gladstone Institutes,1,0,Research,Academia / Research
+Global Marketing,1,0,Other,Product / Business
+Gusto,1,0,Other,Product / Business
+H.I.G. Capital,1,0,Finance,Finance / Banking
+HH Capital Management,1,0,Finance,Other
+Haitong Innovation Securities Investment Co.,1,0,Finance,Other
+Harvard,1,0,Research,Academia / Research
+Harvard Business School,1,0,Graduate Education,Other
+Harvard Medical School -Massachusetts General Hospital,1,0,Higher Education,Academia / Research
+Harvest Fund,1,0,Other,Data Science / Machine Learning
+Haywoods Lodge,1,0,Other,Other
+Hellman & Friedman,1,0,Finance,Other
+High Fantasy Pictures,1,0,Other,Other
+High School Math Teacher,1,0,Higher Education,Other
+Highfort Investment,1,0,Finance,Quant / Trading
+Highridge Capital Management,1,0,Finance,Other
+Hisilicon,1,0,Other,Other
+HuaTai Securities Co.,1,0,Finance,Finance / Banking
+Huatai Securities Company,1,0,Finance,Other
+Huawei,1,0,Technology,Software Engineering
+Hudson River Trading,1,0,Finance,Software Engineering
+Humanity Forward,1,0,Other,Other
+ICON,1,0,Healthcare / Biotech,Academia / Research
+IDeaS Revenue Solutions,1,0,Other,Other
+IFC (International Finance Corporation),1,0,Finance,Consulting / Strategy
+IMC,1,0,Finance,Quant / Trading
+IQVIA,1,0,Other,Academia / Research
+Idalion Capital,1,0,Finance,Quant / Trading
+Indeed.com,1,0,Other,Other
+Indian Institute of Science,1,0,Higher Education,Academia / Research
+Indian Statistical Institute,1,0,Higher Education,Academia / Research
+Inflammatix,1,0,Other,Data Science / Machine Learning
+Insight Data Science,1,0,Other,Data Science / Machine Learning
+Institute of Functional Genomics,1,0,Higher Education,Other
+Institute of Social and Preventive Medicine,1,0,Higher Education,Graduate Study
+Internal Medicine,1,0,Higher Education,Other
+International Business Development,1,0,Government / Public Sector,Other
+Investment Banking,1,0,Finance,Other
+J.P. Morgan Chase & Co.,1,0,Other,Data Science / Machine Learning
+JD.com,1,0,Other,Other
+JMP Statistical Discovery,1,0,Other,Software Engineering
+John Hopkins University,1,0,Higher Education,Academia / Research
+Johnson & Johnson,1,0,Other,Data Science / Machine Learning
+Jump Trading Group,1,0,Finance,Quant / Trading
+Juno Therapeutics,1,0,Other,Academia / Research
+Kaiser Permanente,1,0,Other,Other
+Khosla Ventures,1,0,Other,Other
+King Abdullah University of Science and Technology,1,0,Higher Education,Software Engineering
+Kolkata Indian Statistical Institute,1,0,Higher Education,Academia / Research
+LLC - Internship,1,0,Finance,Quant / Trading
+Lancaster University,1,0,Higher Education,Academia / Research
+Lawrence Livermore National Laboratory,1,0,Research,Data Science / Machine Learning
+Legal and Compliance,1,0,Finance,Other
+Liberty Mutual Group,1,0,Healthcare / Biotech,Data Science / Machine Learning
+Liberty Mutual Insurance,1,0,Other,Data Science / Machine Learning
+Lightning Market,1,0,Other,Product / Business
+Lloyds Banking Group,1,0,Finance,Quant / Trading
+Lockerdome,1,0,Other,Data Science / Machine Learning
+London Business School,1,0,Graduate Education,Other
+Lorica Asset Management,1,0,Government / Public Sector,Finance / Banking
+Ltd.,1,0,Finance,Data Science / Machine Learning
+Lubrizol Corp,1,0,Other,Data Science / Machine Learning
+MIT Laboratory for Information and Decision Systems,1,0,Research,Academia / Research
+MIT Management Sloan School,1,0,Higher Education,Academia / Research
+MacMillan Center,1,0,Government / Public Sector,Academia / Research
+Machine Intelligence Group Leader,1,0,Research,Other
+Magic,1,0,Other,Product / Business
+Manning & Napier,1,0,Other,Other
+Marketing,1,0,Other,Data Science / Machine Learning
+Marketing Science,1,0,Other,Other
+Massey University,1,0,Higher Education,Academia / Research
+Math Department,1,0,Higher Education,Academia / Research
+Mathematics Department,1,0,Higher Education,Academia / Research
+McGill University,1,0,Higher Education,Academia / Research
+Medtronic,1,0,Healthcare / Biotech,Data Science / Machine Learning
+Meituan,1,0,Other,Other
+Miami Dolphins and Hard Rock Stadium,1,0,Other,Other
+MicroByre,1,0,Other,Academia / Research
+Milliman,1,0,Other,Finance / Banking
+Mirae Asset Global Investments,1,0,Finance,Other
+Morgan Stanley Expansion Capital,1,0,Finance,Other
+Munich RE,1,0,Other,Other
+NC State,1,0,Other,Graduate Study
+NIH - National Cancer Center,1,0,Healthcare / Biotech,Biostatistics / Healthcare Analytics
+NetApp,1,0,Technology,Software Engineering
+Neustar,1,0,Other,Data Science / Machine Learning
+New York Times,1,0,Media,Other
+New York University,1,0,Higher Education,Academia / Research
+Nike,1,0,Other,Data Science / Machine Learning
+Northwestern University,1,0,Higher Education,Graduate Study
+Novartis,1,0,Healthcare / Biotech,Academia / Research
+ORAU,1,0,Other,Other
+Oak Ridge National Laboratory,1,0,Research,Other
+Oak Street Health,1,0,Healthcare / Biotech,Data Science / Machine Learning
+Ohio State University,1,0,Higher Education,Graduate Study
+Overhauser Li Consulting,1,0,Consulting,Consulting / Strategy
+Palo Alto Networks,1,0,Other,Data Science / Machine Learning
+Panton,1,0,Other,Other
+Partners Group,1,0,Other,Finance / Banking
+Paypal,1,0,Other,Data Science / Machine Learning
+Penn State University,1,0,Graduate Education,Graduate Study
+Pfizer,1,0,Other,Data Science / Machine Learning
+Philo,1,0,Finance,Other
+Phoenix,1,0,Other,Other
+PineSide Technology,1,0,Technology,Software Engineering
+Plaid,1,0,Technology,Software Engineering
+Plymouth Rock Assurance,1,0,Healthcare / Biotech,Data Science / Machine Learning
+Point 72,1,0,Finance,Quant / Trading
+Portland State University,1,0,Higher Education,Academia / Research
+Precision,1,0,Other,Data Science / Machine Learning
+Princeton University,1,0,Higher Education,Academia / Research
+Prism Analytics,1,0,Other,Data Science / Machine Learning
+Progress Tracking & Personalization,1,0,Media,Other
+Proofpoint,1,0,Other,Data Science / Machine Learning
+Protective Life,1,0,Other,Data Science / Machine Learning
+Prudential Financial,1,0,Other,Data Science / Machine Learning
+QIC Global Infrastructure,1,0,Finance,Other
+QMA,1,0,Finance,Other
+Qualtrics,1,0,Consulting,Consulting / Strategy
+Quantitative Analysis,1,0,Finance,Other
+QuantumBlack,1,0,Finance,Data Science / Machine Learning
+Queens College,1,0,Higher Education,Academia / Research
+RAND Corporation,1,0,Other,Academia / Research
+RTI,1,0,Other,Academia / Research
+Raleigh,1,0,Other,Other
+Rand Corporation,1,0,Other,Academia / Research
+Research,1,0,Other,Other
+Research Laboratory,1,0,Research,Academia / Research
+Restaurant Brands International,1,0,Government / Public Sector,Data Science / Machine Learning
+Robinhood,1,0,Other,Data Science / Machine Learning
+Roblox,1,0,Technology,Data Science / Machine Learning
+Rocketblocks,1,0,Other,Product / Business
+Roundtable Analytics,1,0,Other,Other
+Ruby Ray,1,0,Other,Other
+SAP Labs,1,0,Healthcare / Biotech,Data Science / Machine Learning
+SPD Bank,1,0,Finance,Other
+Saint Louis University,1,0,Higher Education,Other
+Samsung Life Insurance,1,0,Other,Other
+Santa Cruz,1,0,Higher Education,Academia / Research
+Santa Fe Institute,1,0,Research,Academia / Research
+Sayari Labs,1,0,Technology,Software Engineering
+Science and Technology Policy Institute (STPI,1,0,Research,Data Science / Machine Learning
+Social and Scientific Systems,1,0,Other,Product / Business
+SoftBank Investment Advisors,1,0,Finance,Other
+Software and Platforms,1,0,Technology,Consulting / Strategy
+Soochow Securities,1,0,Finance,Quant / Trading
+Spurs Sports & Entertainment,1,0,Sports Analytics,Data Science / Machine Learning
+Stanford,1,0,Research,Data Science / Machine Learning
+Statistical Ecology Associates LLC,1,0,Other,Other
+Statistics TA Head - Hematology,1,0,Healthcare / Biotech,Other
+Stealth Startup-Contract,1,0,Technology,Software Engineering
+Stockfuse.com,1,0,Other,Other
+Suning E-commerce,1,0,Other,Data Science / Machine Learning
+Systems & Technology Research,1,0,Other,Data Science / Machine Learning
+T. Rowe Price,1,0,Finance,Other
+TPG Sixth Street Partners,1,0,Other,Other
+Taikang Life Insurance Co.,1,0,Other,Other
+The Beneficient Company,1,0,Finance,Other
+The Carlyle Group,1,0,Other,Other
+The Chinese University Of Hong Kong,1,0,Higher Education,Academia / Research
+The Chinese University of Hong Kong,1,0,Higher Education,Academia / Research
+The Icebox Cool Stuff,1,0,Higher Education,Other
+The University of Notre Dame,1,0,Higher Education,Academia / Research
+The Voleon Group,1,0,Other,Data Science / Machine Learning
+TikTok,1,0,Technology,Data Science / Machine Learning
+Translational Image Analysis and Machine Learning Center,1,0,Higher Education,Data Science / Machine Learning
+Traveler's Insurance,1,0,Consulting,Consulting / Strategy
+Travelers,1,0,Other,Data Science / Machine Learning
+TriEdge Investments,1,0,Finance,Data Science / Machine Learning
+TrialSpark,1,0,Other,Other
+Tulane University,1,0,Higher Education,Graduate Study
+Twitter,1,0,Finance,Quant / Trading
+U.S. Environmental Protection Agency,1,0,Other,Academia / Research
+UC Berkeley,1,0,Research,Academia / Research
+UNC-CH,1,0,Research,Academia / Research
+UNC-Chapel Hill,1,0,Healthcare / Biotech,Graduate Study
+USFDA,1,0,Healthcare / Biotech,Academia / Research
+Universidad Federal de Minas Gerais,1,0,Higher Education,Academia / Research
+Universidad de Los Andes,1,0,Higher Education,Academia / Research
+Universita Di Roma,1,0,Higher Education,Academia / Research
+Universita di Roma,1,0,Higher Education,Academia / Research
+University College,1,0,Higher Education,Academia / Research
+University of Alabama,1,0,Higher Education,Academia / Research
+University of Alberta,1,0,Higher Education,Other
+University of Andes,1,0,Higher Education,Academia / Research
+University of Berkeley,1,0,Higher Education,Graduate Study
+University of California Davis,1,0,Higher Education,Academia / Research
+University of California Santa Cruz,1,0,Higher Education,Academia / Research
+University of California- Santa Cruz,1,0,Higher Education,Academia / Research
+University of Cincinnati,1,0,Higher Education,Academia / Research
+University of Connecticut,1,0,Higher Education,Academia / Research
+University of Copenhagen,1,0,Higher Education,Academia / Research
+University of Florida,1,0,Higher Education,Academia / Research
+University of Illinois,1,0,Higher Education,Graduate Study
+University of Jyvaskla (JYU - Finland),1,0,Higher Education,Academia / Research
+University of Kansas Medical Center,1,0,Higher Education,Academia / Research
+University of Massachusetts,1,0,Higher Education,Academia / Research
+University of Michigan Law School,1,0,Higher Education,Other
+University of Michigan-Ann Arbor,1,0,Higher Education,Academia / Research
+University of Missouri,1,0,Higher Education,Academia / Research
+University of Texas,1,0,Higher Education,Academia / Research
+University of Texas at Dallas,1,0,Higher Education,Academia / Research
+University of Turin,1,0,Higher Education,Academia / Research
+University of Wisconsin - Madison,1,0,Higher Education,Graduate Study
+Università degli Studi di Torino,1,0,Higher Education,Academia / Research
+Urbana-Champaign,1,0,Higher Education,Other
+VP Corporation,1,0,Other,Data Science / Machine Learning
+Vienna University of Economics & Business,1,0,Higher Education,Graduate Study
+Virtual Kitchen Co,1,0,Other,Product / Business
+Visa,1,0,Other,Data Science / Machine Learning
+Voya Financial,1,0,Other,Other
+Wake & Late,1,0,Other,Other
+Walmart,1,0,Other,Data Science / Machine Learning
+Walmart Global Tech,1,0,Other,Data Science / Machine Learning
+Walmart Tech,1,0,Other,Data Science / Machine Learning
+Warner Music Group,1,0,Other,Data Science / Machine Learning
+Washington University in St. Louis,1,0,Higher Education,Academia / Research
+Waterfall Asset Management LLC,1,0,Finance,Other
+Wayfair,1,0,Other,Data Science / Machine Learning
+Wells Fargo Securities,1,0,Finance,Quant / Trading
+Western Illinois University,1,0,Higher Education,Academia / Research
+Wichita State University,1,0,Higher Education,Academia / Research
+Williams & Connolly,1,0,Other,Other
+Willis Towers Watson,1,0,Other,Data Science / Machine Learning
+X (Formerly Google{X},1,0,Technology,Other
+Xi'an University of Finance and Economics,1,0,Higher Education,Academia / Research
+Yamanashi University,1,0,Higher Education,Academia / Research
+Yilian Education Technology,1,0,Other,Other
+YipitData,1,0,Other,Other
+dbt Labs,1,0,Other,Product / Business
+deCODE Genetics,1,0,Other,Other
+home Mom,1,0,Other,Other
+iHeartMedia,1,0,Media,Data Science / Machine Learning

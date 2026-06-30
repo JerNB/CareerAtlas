@@ -1,0 +1,49 @@
+career_path,skill,requirement_level,priority_score,why_it_matters,starter_course_examples,advanced_course_examples,project_examples
+Software Engineering,Programming,required,5,"Software roles require ability to implement, test, and debug code.",COMPSCI 101L; COMPSCI 201,COMPSCI 307D; COMPSCI 308,Build and deploy a full-stack web app.
+Software Engineering,Algorithms / Data Structures,required,5,Core interview and engineering skill for efficient programs.,COMPSCI 201,COMPSCI 330; COMPSCI 531D,Implement a searchable data structure library.
+Software Engineering,Software Engineering,required,5,"Larger products require design, maintainability, and delivery discipline.",COMPSCI 207; COMPSCI 307D,COMPSCI 308; COMPSCI 408,Ship a client-facing product with tests and docs.
+Software Engineering,Databases / SQL,recommended,4,Many software products store and query structured data.,COMPSCI 216; STA 504,COMPSCI 316,Add a database-backed feature to an app.
+Software Engineering,Ethics / Policy,nice_to_have,2,Responsible engineering depends on privacy and social-impact awareness.,COMPSCI 172CN,AI-DUKE 008,Write a short risk assessment for a software product.
+Data Science / Analytics,Statistics,required,5,Analytics work depends on valid summaries and uncertainty reasoning.,STA 199CCL; STA 101L,STA 332; STA 402L,Analyze a public dataset and explain uncertainty.
+Data Science / Analytics,Data Science,required,5,"Data roles require data cleaning, modeling, and interpretation workflows.",STA 199CCL; COMPSCI 116,STA 323L; COMPSCI 526,Build a reproducible analysis notebook.
+Data Science / Analytics,Databases / SQL,required,5,Most analytics work starts with extracting and joining structured data.,STA 504; COMPSCI 216,COMPSCI 316,Create a SQL-backed dashboard.
+Data Science / Analytics,Data Visualization,recommended,4,Analysts need to communicate patterns and caveats visually.,STA 313L,COMPSCI 474; STA 540L,Publish an interactive dashboard.
+Data Science / Analytics,Communication,recommended,4,Insights must be translated into decisions for nontechnical audiences.,STA 440L,STA 583; STA 470S,Write an executive summary for a data project.
+Machine Learning / AI,Machine Learning / AI,required,5,"AI/ML roles require model training, evaluation, and deployment literacy.",STA 325L; COMPSCI 371,COMPSCI 570; STA 671D,Train and evaluate a predictive model.
+Machine Learning / AI,Probability,required,5,Uncertainty and model behavior rely on probability foundations.,STA 240L; STA 230,STA 561D; COMPSCI 571D,Compare probabilistic model outputs.
+Machine Learning / AI,Optimization,recommended,4,Training models depends on optimization methods and objective functions.,STA 314,COMPSCI 565,Implement gradient-based model fitting.
+Machine Learning / AI,Deep Learning,recommended,4,Modern AI workflows often use neural networks and representation learning.,COMPSCI 574,COMPSCI 675D,Fine-tune or evaluate a neural model.
+Machine Learning / AI,Natural Language Processing,recommended,4,Language systems are a major applied AI area.,COMPSCI 375; COMPSCI 378A,COMPSCI 572,Build a retrieval or chatbot prototype.
+Quant / Trading,Probability,required,5,Quant work depends on stochastic reasoning and risk under uncertainty.,STA 230; STA 240L,STA 571,Solve probability interview-style questions.
+Quant / Trading,Statistics,required,5,"Trading research uses estimation, testing, and model validation.",STA 101L; STA 221L,STA 332; STA 402L,Backtest a simple statistical signal.
+Quant / Trading,Algorithms / Data Structures,recommended,4,Quant interviews and trading systems require efficient algorithms.,COMPSCI 201,COMPSCI 330; COMPSCI 531D,Implement a fast backtesting engine.
+Quant / Trading,Optimization,recommended,4,Portfolio and model calibration problems use optimization.,STA 314,COMPSCI 565,Optimize a toy portfolio under constraints.
+Quant / Trading,Finance / Quant,recommended,4,Domain context helps translate models into market decisions.,STA 340; STA 542,STA 571,Write a trading research memo.
+Finance / Investment,Statistics,required,4,Investment analysis benefits from quantitative evidence and risk reasoning.,STA 101L; STA 199CCL,STA 332; STA 402L,Analyze company or market data.
+Finance / Investment,Finance / Quant,required,5,"Finance paths need market, risk, and forecasting context.",STA 240L; STA 340,STA 542; STA 571,Build a forecast or valuation-support notebook.
+Finance / Investment,Communication,required,4,Finance work requires concise memos and stakeholder communication.,STA 440L,STA 470S; STA 583,Create an investment one-pager.
+Finance / Investment,Data Science,recommended,3,"Data skills support screening, reporting, and alternative data work.",STA 199CCL,STA 504; COMPSCI 216,Automate a financial data report.
+Consulting / Strategy,Communication,required,5,Consultants must explain recommendations clearly to clients.,STA 440L,STA 470S; STA 583,Write a client-facing recommendation memo.
+Consulting / Strategy,Research Methods,required,4,Structured research supports diagnosis and recommendations.,STA 322,STA 640,Design a survey and summarize implications.
+Consulting / Strategy,Data Visualization,recommended,4,Consulting deliverables often rely on clean charts and executive summaries.,STA 313L,STA 540L,Create a slide-ready analysis deck.
+Consulting / Strategy,Domain Analytics,recommended,3,Industry context makes analysis actionable.,STA 345; COMPSCI 226,STA 598; STA 450L,Analyze a business or policy case dataset.
+Product / Business Analytics,Data Science,required,5,Product analytics depends on measuring behavior and outcomes from data.,STA 199CCL; COMPSCI 116,COMPSCI 526; STA 540L,Analyze a product funnel.
+Product / Business Analytics,Databases / SQL,required,5,Product analysts frequently query event and customer data.,STA 504; COMPSCI 216,COMPSCI 316,Build SQL metrics for a product.
+Product / Business Analytics,Research Methods,recommended,4,Product decisions combine behavioral data with user research.,COMPSCI 226; STA 322,STA 640,Run a small user study and metrics review.
+Product / Business Analytics,Software Engineering,recommended,3,Technical product work benefits from implementation literacy.,COMPSCI 101L,COMPSCI 307D; COMPSCI 408,Prototype a data-informed product feature.
+Healthcare / Biostatistics,Statistics,required,5,Biostatistics needs rigorous statistical reasoning for health studies.,STA 102L; STA 198L,STA 332; STA 402L,Analyze a clinical or public-health dataset.
+Healthcare / Biostatistics,Research Methods,required,5,Study design and causal reasoning are central in health evidence.,STA 322,STA 640,Design an observational health study.
+Healthcare / Biostatistics,Domain Analytics,required,5,Healthcare data work requires biomedical or public-health context.,STA 198L; STA 102L,STA 598; STA 613,Build a health analytics report.
+Healthcare / Biostatistics,Communication,recommended,4,Health analyses must be communicated carefully to mixed audiences.,STA 440L,STA 583; STA 470S,Write a plain-language health data brief.
+Academia / Research,Research Methods,required,5,"Research paths require study design, evidence evaluation, and reproducibility.",STA 322,STA 640,Join a research project or honors thesis.
+Academia / Research,Statistical Inference,required,5,Graduate-level research often relies on inference and theory.,STA 240L; STA 332,STA 402L; STA 640,Replicate a published statistical analysis.
+Academia / Research,Communication,recommended,4,"Research impact depends on papers, posters, and presentations.",STA 440L,STA 583,Present a poster or technical write-up.
+Academia / Research,Machine Learning / AI,nice_to_have,3,Many current research areas use ML methods.,STA 325L; COMPSCI 371,STA 671D; COMPSCI 671D,Prototype a model for a research question.
+Graduate Study,Probability,required,5,"Statistics, ML, and quantitative graduate programs expect probability depth.",STA 230; STA 240L,STA 571; COMPSCI 571D,Work through advanced probability problem sets.
+Graduate Study,Statistical Inference,required,5,Inference is foundational for statistical science graduate preparation.,STA 332,STA 402L; STA 640,Write a proof-oriented inference note.
+Graduate Study,Algorithms / Data Structures,recommended,4,CS and ML graduate paths require algorithms and complexity foundations.,COMPSCI 201,COMPSCI 330; COMPSCI 531D,Implement and analyze algorithms.
+Graduate Study,Research Methods,required,5,Research experience is important preparation for graduate study.,STA 322,STA 640,Complete an independent research project.
+Public Sector / Policy,Ethics / Policy,required,5,"Policy paths require understanding social impact, fairness, and governance.",COMPSCI 172CN,AI-DUKE 008,Write an algorithmic-impact memo.
+Public Sector / Policy,Statistics,required,4,Policy analysis needs credible evidence and quantitative reasoning.,STA 101L; STA 199CCL,STA 322; STA 640,Evaluate a public program dataset.
+Public Sector / Policy,Communication,required,5,Policy work requires clear recommendations for nontechnical audiences.,STA 440L,STA 583; STA 470S,Prepare a policy brief with data.
+Public Sector / Policy,Data Science,recommended,4,Government and civic roles increasingly use data tools and dashboards.,STA 199CCL; COMPSCI 116,STA 504; COMPSCI 216,Build a civic-data dashboard.
