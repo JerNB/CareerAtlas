@@ -1,0 +1,12 @@
+priority,pattern,career_path,confidence,source
+10,"machine learning|\\bml\\b|artificial intelligence|\\bai\\b|deep learning",Machine Learning / AI,90,role_pattern
+20,"software|developer|\\bswe\\b|data engineer|systems engineer|engineering",Software Engineering,90,role_pattern
+30,"data scientist|data analyst|analytics|business intelligence",Data Science / Analytics,85,role_pattern
+40,"quant|trading|trader|model risk|risk management",Quant / Trading,90,role_pattern
+50,"investment banking|investment analyst|banking analyst|private equity|asset management|fixed income|actuarial",Finance / Investment,85,role_pattern
+60,"consultant|consulting|strategy|business analyst",Consulting / Strategy,85,role_pattern
+70,"product manager|product management|growth|operations|program manager",Product / Business Analytics,80,role_pattern
+80,"biostatistician|biostatistics|biometrics|clinical|pharma|epidemiology",Healthcare / Biostatistics,90,role_pattern
+90,"professor|lecturer|research scientist|postdoc|postdoctoral|research assistant|statistician|scientist|fellow",Academia / Research,85,role_pattern
+100,"ph\\.?d\\.? program|phd student|master'?s program|master'?s student|graduate student",Graduate Study,90,role_pattern
+110,"government|public policy|policy analyst|federal|legislator|digital corps",Public Sector / Policy,85,role_pattern

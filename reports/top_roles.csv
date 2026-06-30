@@ -1,0 +1,569 @@
+role,count,count_recent_undergrad,role_category,role_function,avg_role_confidence,suspicious_role_count,main_industries
+Data Scientist,73,18,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other; Technology; Finance
+Assistant Professor,43,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Software Engineer,40,29,Software Engineering,Software Engineering,90.0,0,Technology; Media; Graduate Education
+Associate Professor,35,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Research Scientist,20,0,Academia / Research,Academia / Research,90.0,0,Technology; Other; Finance
+Quantitative Researcher,18,1,Quant / Trading,Quant / Trading,90.0,0,Finance
+Senior Data Scientist,18,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other; Technology; Consulting
+Analyst,17,10,Other,Other,35.0,17,Finance; Other; Sports Analytics
+Ph.D. Program,17,3,Graduate Study,Graduate Study,90.0,0,Higher Education; Healthcare / Biotech; Finance
+Associate,15,6,Other,Other,35.0,15,Consulting; Finance; Other
+"Assistant Professor, Statistics",12,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Postdoctoral Researcher,12,0,Academia / Research,Academia / Research,90.0,0,Higher Education; Research
+Statistician,11,1,Academia / Research,Academia / Research,90.0,0,Other; Research; Finance
+"Ph.D. Program, Statistical Science",11,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+Data Analyst,10,5,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other; Technology; Healthcare / Biotech
+PhD Student,10,2,Graduate Study,Graduate Study,90.0,0,Graduate Education
+Machine Learning Engineer,7,2,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other; Technology; Healthcare / Biotech
+Director,7,1,Other,Other,35.0,7,Finance; Other; Sports Analytics
+"Ph.D. Program, Statistics",7,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+Statistical Scientist,7,0,Academia / Research,Academia / Research,90.0,0,Consulting; Healthcare / Biotech
+Product Manager,6,4,Product / Business,Product / Business,90.0,0,Technology; Other; Finance
+Consultant,6,2,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+Software Development Engineer,6,2,Software Engineering,Software Engineering,90.0,0,Technology; Media; Higher Education
+Data Science Manager,6,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Professor,6,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Data Engineer,5,3,Software Engineering,Software Engineering,90.0,0,Technology; Other; Finance
+Manager,5,1,Other,Other,35.0,5,Finance; Other
+Senior Consultant,5,1,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting; Finance
+Senior Manager,5,1,Other,Other,60.0,0,Other; Finance; Government / Public Sector
+Research Assistant,4,3,Academia / Research,Academia / Research,90.0,0,Higher Education; Government / Public Sector; Other
+Associate Data Scientist,4,2,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other; Technology
+Intern,4,2,Other,Other,35.0,4,Finance; Other; Technology
+Quantitative Analyst,4,2,Quant / Trading,Quant / Trading,90.0,0,Finance
+Senior Product Manager,4,2,Product / Business,Product / Business,90.0,0,Other; Technology
+Actuarial Analyst,4,1,Finance / Banking,Finance / Banking,90.0,0,Healthcare / Biotech; Other; Finance
+"Assistant Professor, Biostatistics",4,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Associate Professor of Statistics,4,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Associate Professor, Virginia Tech",4,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Ph.D. Program, Biostatistics",4,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+Principal Data Scientist,4,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Government / Public Sector; Technology; Finance
+"Professor, Statistics",4,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Research Data Scientist,4,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology; Higher Education
+Senior Staff Data Scientist,4,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Staff Data Scientist,4,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Business Analyst,3,3,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+Investment Analyst,3,3,Finance / Banking,Finance / Banking,90.0,0,Finance
+Master's Student,3,3,Graduate Study,Graduate Study,90.0,0,Graduate Education
+Software Engineer II,3,3,Software Engineering,Software Engineering,90.0,0,Technology
+Investor,3,2,Other,Other,60.0,0,Finance
+Senior Business Analyst,3,2,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting; Finance
+Senior Data Analyst,3,2,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other; Technology; Healthcare / Biotech
+Strategy Analyst,3,2,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting; Other
+Actuarial Assistant,3,1,Other,Other,60.0,0,Other; Finance
+Co-Founder,3,1,Other,Other,60.0,0,Other; Technology
+Research Fellow,3,1,Other,Other,60.0,0,Higher Education
+Applied Scientist,3,0,Academia / Research,Academia / Research,90.0,0,Technology; Other
+Assistant Professor of Biostatistics,3,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"La Quinta Centennial Professor of Statistics, Department of Statistics and Data Sciences, Department of Information, Risk, and Operations Management, The University of Texas",3,0,Data Science / Machine Learning,Data Science / Machine Learning,25.0,3,Higher Education
+Lecturer,3,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Managing Director,3,0,Other,Other,60.0,0,Finance
+Mathematical Statistician,3,0,Academia / Research,Academia / Research,90.0,0,Other
+Postdoctoral Fellow,3,0,Academia / Research,Academia / Research,90.0,0,Research; Higher Education
+Postdoctoral Research Fellow,3,0,Academia / Research,Academia / Research,90.0,0,Higher Education; Research
+Product Scientist,3,0,Academia / Research,Academia / Research,90.0,0,Other; Healthcare / Biotech
+Research Associate,3,0,Other,Other,60.0,0,Finance; Government / Public Sector; Healthcare / Biotech
+Senior Director,3,0,Other,Other,60.0,0,Other; Healthcare / Biotech
+Senior Machine Learning Scientist,3,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other; Technology
+Senior Quantitative Researcher,3,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+Statistical Analyst,3,0,Other,Other,60.0,0,Other
+Vice President,3,0,Other,Other,35.0,3,Finance
+Visiting Assistant Professor,3,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Associate Consultant,2,2,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+"Associate, Boston Consulting Group",2,2,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+Goldman Sachs,2,2,Other,Other,25.0,2,Finance
+Graduate Student,2,2,Graduate Study,Graduate Study,90.0,0,Higher Education
+Investment Banking Analyst,2,2,Finance / Banking,Finance / Banking,90.0,0,Finance
+Research Analyst,2,2,Quant / Trading,Quant / Trading,90.0,0,Higher Education
+Research Data Analyst,2,2,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Higher Education
+Data Scientist II,2,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology; Healthcare / Biotech
+Financial Analyst,2,1,Finance / Banking,Finance / Banking,90.0,0,Other; Finance
+Investment Associate,2,1,Other,Other,60.0,0,Finance
+MBA Program,2,1,Other,Other,60.0,0,Graduate Education
+Machine Learning Researcher,2,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Higher Education; Technology
+Machine Learning Scientist,2,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other; Technology
+Machine Learning Software Engineer,2,1,Software Engineering,Software Engineering,90.0,0,Technology
+Morgan Stanley,2,1,Other,Other,25.0,2,Finance
+"Ph.D. Program, Statistics, Virginia Tech, Blacksburg, VA",2,1,Graduate Study,Graduate Study,90.0,0,Higher Education
+"PhD Student, Computer Science",2,1,Graduate Study,Graduate Study,90.0,0,Graduate Education
+Private Equity Associate,2,1,Finance / Banking,Finance / Banking,90.0,0,Finance
+Senior Analyst,2,1,Other,Other,60.0,0,Finance; Consulting
+Senior Scientist,2,1,Academia / Research,Academia / Research,90.0,0,Other
+AVP Citigroup,2,0,Other,Other,60.0,0,Finance
+Adjunct Professor,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Algorithm Engineer,2,0,Other,Other,60.0,0,Other
+Applied Research Data Scientist,2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Assistant Professor of Statistical Science,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Assistant Professor of the Practice,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Assistant Professor, Statistical Science",2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Assistant Professor, Statistics and Machine Learning, The University of Texas",2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Higher Education
+Assistant Teaching Professor in Statistics,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Associate Dean/Associate Professor,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Associate Professor and Head of Statistics, Computer Science and Statistics",2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Associate Professor of Economics,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Associate Professor of Statistics and Co-Director,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Bio-Statistician,2,0,Academia / Research,Academia / Research,90.0,0,Healthcare / Biotech
+Biostatistician,2,0,Academia / Research,Academia / Research,90.0,0,Research
+Biostatistician II,2,0,Academia / Research,Academia / Research,90.0,0,Healthcare / Biotech; Graduate Education
+Business Strategy Analyst,2,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Other
+"COO and Principal Statistician, Incogen, Inc., Lecturer",2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Causal Inference Researcher,2,0,Other,Other,60.0,0,Technology
+Chief Data Officer,2,0,Other,Other,60.0,0,Other
+Chief Investment Officer of Passive Equities and Multi-Asset Strategies,2,0,Other,Other,60.0,0,Finance
+"Co-Director, Assistant Professor",2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Consultant, Risk Advisory",2,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+Content Data Scientist,2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Director of Data Science,2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+"Director of Data Science, Maps",2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Director of Sourcing Data Science,2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+"Director, MS Program, Biostatistics and Data Science",2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Healthcare / Biotech
+Distinguished Member of the Technical Staff,2,0,Other,Other,60.0,0,Government / Public Sector; Higher Education
+Executive Vice President and Chief Statistician,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Full Professor of Statistics and Econometrics,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"GI Strategy Head, Late Oncology Statistics, Executive Director",2,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Healthcare / Biotech
+Lead Data Scientist,2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Lead Statistician,2,0,Academia / Research,Academia / Research,90.0,0,Research
+"Manager, Data Sciences",2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Managing Director and Head of Data Science,2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Postdoctoral Associate,2,0,Academia / Research,Academia / Research,90.0,0,Research; Higher Education
+President,2,0,Other,Other,60.0,0,Other; Finance
+Product Modeling Analyst,2,0,Other,Other,60.0,0,Other
+Professor & Director of Statistics,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Professor and Chair of Statistics and Data Sciences, The University of Texas",2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Higher Education
+Professor and Gilbert S. Omenn Endowed Chair in Biostatistics,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Professor of Public Health Sciences,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Professor of Statistics,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Professor, Statistical Science, Sapienza",2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Quantitative Analyst, YouTube Data Science Team",2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Quantitative Research Associate,2,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+Research Assistant Professor,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Research Associate Professor (with tenure),2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Research Associate, Alliance for Catholic Education",2,0,Other,Other,60.0,0,Higher Education
+"Research Director, CNR IMATI",2,0,Academia / Research,Academia / Research,90.0,0,Government / Public Sector
+"Research Fellow, Climate Central, Inc., Project Scientist III",2,0,Academia / Research,Academia / Research,90.0,0,Research
+"Research Scientist, CTSDMC",2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Research Statistician,2,0,Academia / Research,Academia / Research,90.0,0,Government / Public Sector; Healthcare / Biotech
+Residues Field Manager,2,0,Other,Other,60.0,0,Other
+Senior Advisor,2,0,Other,Other,60.0,0,Other
+Senior Business Intelligence Analyst,2,0,Other,Other,60.0,0,Other; Research
+"Senior Data Scientist, Experimentation Platform Team",2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+"Senior Manager, Research Data Science",2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Finance
+Senior Research Scientist,2,0,Academia / Research,Academia / Research,90.0,0,Other; Healthcare / Biotech
+Senior Researcher,2,0,Other,Other,60.0,0,Other
+Senior Staff Data Scientist & Director,2,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Senior Statistician,2,0,Academia / Research,Academia / Research,90.0,0,Other
+"Software Engineer, Machine Learning",2,0,Software Engineering,Software Engineering,90.0,0,Technology
+Sr. Quantitative Analyst,2,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+Statistical Geneticist and Bioinformatics Scientist,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Stein Fellow/Lecturer,2,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Technical Consultant,2,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+UBS,2,0,Other,Other,60.0,0,Other
+University of Colorado Boulder,2,0,Other,Other,25.0,2,Higher Education
+"VP Engineering, Head of Pinner Discovery",2,0,Other,Other,60.0,0,Technology
+Vice President for Research and Education,2,0,Other,Other,60.0,0,Research
+"Analytics Fellow, Data Science Division",1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Sports Analytics
+Area Sales Manager,1,1,Other,Other,60.0,0,Technology
+Assistant Quantitative Trader,1,1,Quant / Trading,Quant / Trading,90.0,0,Finance
+Assistant Research Scientist,1,1,Academia / Research,Academia / Research,90.0,0,Research
+Assistant Vice President,1,1,Other,Other,60.0,0,Other
+Assistant to EVP and SVP,1,1,Other,Other,60.0,0,Media
+Associate Producer,1,1,Other,Other,60.0,0,Media
+Associate Software Engineer,1,1,Software Engineering,Software Engineering,90.0,0,Technology
+Associate Vice President,1,1,Other,Other,60.0,0,Finance
+Auf,1,1,Other,Other,60.0,0,Higher Education
+Back End Developer,1,1,Software Engineering,Software Engineering,90.0,0,Technology
+"Bioinformatician I, Dave Lab",1,1,Other,Other,60.0,0,Higher Education
+Business Data Analyst II,1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Government / Public Sector
+Business Development Intern,1,1,Other,Other,60.0,0,Other
+Business Operations Analyst,1,1,Product / Business,Product / Business,90.0,0,Technology
+CEO & Cofounder @ AdaptiLab,1,1,Other,Other,60.0,0,Other
+"China Country Team, Market Access and Strategy, Clinton Health Access Initiative, Inc.",1,1,Consulting / Strategy,Consulting / Strategy,90.0,0,Healthcare / Biotech
+Citi,1,1,Other,Other,60.0,0,Finance
+Customer Experience Analyst,1,1,Other,Other,60.0,0,Healthcare / Biotech
+Cyber Capabilities Development Officer,1,1,Other,Other,60.0,0,Other
+Cyber Security Consultant,1,1,Consulting / Strategy,Consulting / Strategy,90.0,0,Finance
+Data Analyst II,1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Data Science Analyst I,1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Higher Education
+Data Science Engineer,1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Healthcare / Biotech
+Data Scientist Intern,1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+"Data Scientist, Industrials/Tech",1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Finance
+"Data Scientist, Instagram Elections Integrity Team",1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Data Technician,1,1,Other,Other,60.0,0,Research
+Data and Tech Analyst II,1,1,Other,Other,60.0,0,Media
+Deployment Strategist,1,1,Other,Other,60.0,0,Technology
+Duke Fuqua '24 Master of Management Studies. Dallas Cowboys Strategic Football Senior Fellow,1,1,Other,Other,60.0,0,Sports Analytics
+Electronic Foreign Exchange Trading Analyst,1,1,Quant / Trading,Quant / Trading,90.0,0,Finance
+Energy Business Analyst,1,1,Consulting / Strategy,Consulting / Strategy,90.0,0,Technology
+Equities Technology Analyst,1,1,Other,Other,60.0,0,Finance
+FanDuel,1,1,Other,Other,60.0,0,Sports Analytics
+Fellow,1,1,Other,Other,60.0,0,Government / Public Sector
+Financial Services Quantitative Analyst,1,1,Quant / Trading,Quant / Trading,90.0,0,Finance
+Fixed Income Analyst,1,1,Finance / Banking,Finance / Banking,90.0,0,Finance
+Football Analyst,1,1,Other,Other,60.0,0,Sports Analytics
+Football Data & Innovation Intern,1,1,Other,Other,60.0,0,Sports Analytics
+Foreign Exchange Sales Associate,1,1,Other,Other,60.0,0,Finance
+Forward Deployed Engineer,1,1,Other,Other,60.0,0,Technology
+Forward Deployed Software Engineer,1,1,Software Engineering,Software Engineering,90.0,0,Technology
+Global Data Analyst,1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Media
+Global Markets Analyst,1,1,Other,Other,60.0,0,Finance
+Greenhill,1,1,Other,Other,60.0,0,Finance
+HSBC,1,1,Other,Other,60.0,0,Finance
+Head of Engineering,1,1,Other,Other,60.0,0,Other
+Healthcare Analyst,1,1,Other,Other,60.0,0,Healthcare / Biotech
+Honeywell,1,1,Other,Other,60.0,0,Other
+IRB Specialist,1,1,Other,Other,60.0,0,Higher Education
+Impact Travel Alliance,1,1,Other,Other,60.0,0,Other
+Incoming Business Data Analyst,1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Sports Analytics
+J.P. Morgan,1,1,Other,Other,25.0,1,Finance
+JD Program,1,1,Other,Other,60.0,0,Higher Education
+Johns Hopkins Whiting School of Engineering,1,1,Other,Other,25.0,1,Higher Education
+Lazard,1,1,Other,Other,60.0,0,Finance
+MBA,1,1,Other,Other,60.0,0,Graduate Education
+"MS Student, Statistics and Data Science",1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Graduate Education
+Management Consultant,1,1,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+Market Analysis,1,1,Other,Other,60.0,0,Finance
+Master's Program,1,1,Graduate Study,Graduate Study,90.0,0,Graduate Education
+"Master's Program, Data Science",1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Higher Education
+"Master's Program, Engineering",1,1,Graduate Study,Graduate Study,90.0,0,Higher Education
+"Masters Student, MPH, Health Policy and Management",1,1,Graduate Study,Graduate Study,90.0,0,Higher Education
+Medical Scribe,1,1,Other,Other,60.0,0,Healthcare / Biotech
+Mergers & Acquisitions Investment Banking Analyst,1,1,Finance / Banking,Finance / Banking,90.0,0,Finance
+Migration Lead,1,1,Other,Other,60.0,0,Technology
+Model Risk AVP,1,1,Other,Other,60.0,0,Other
+Monetization Analyst,1,1,Other,Other,60.0,0,Other
+Neurobiology,1,1,Other,Other,60.0,0,Higher Education
+"Owner, Director of Operations, Run 4 Seventy-Five",1,1,Product / Business,Product / Business,90.0,0,Other
+Ph.D. Candidate in Biostatistics,1,1,Graduate Study,Graduate Study,90.0,0,Higher Education
+PhD Candidate,1,1,Graduate Study,Graduate Study,90.0,0,Research
+PhD student,1,1,Graduate Study,Graduate Study,90.0,0,Graduate Education
+Player Valuation Analyst,1,1,Other,Other,60.0,0,Sports Analytics
+Portfolio Management & Capital Markets Analyst,1,1,Finance / Banking,Finance / Banking,90.0,0,Finance
+Principal,1,1,Other,Other,60.0,0,Finance
+Private Equity Analyst,1,1,Finance / Banking,Finance / Banking,90.0,0,Finance
+"Product Innovation Analyst, Healthcare and Consumer Industry",1,1,Other,Other,60.0,0,Consulting
+Program Manager,1,1,Product / Business,Product / Business,90.0,0,Technology
+Project Manager,1,1,Other,Other,60.0,0,Higher Education
+Quantitative Risk Management,1,1,Quant / Trading,Quant / Trading,90.0,0,Finance
+Quantitative Trader,1,1,Quant / Trading,Quant / Trading,90.0,0,Finance
+Quantitative research for hedge fund,1,1,Quant / Trading,Quant / Trading,90.0,0,Finance
+Recruiting AssociateRecruiting Associate,1,1,Other,Other,60.0,0,Finance
+"Research Assistant, Computer Science",1,1,Other,Other,60.0,0,Higher Education
+"Researcher, Computer Science",1,1,Other,Other,60.0,0,Higher Education
+Retirement Actuarial Student Analyst,1,1,Other,Other,60.0,0,Other
+Risk and Financial Advisory Intern,1,1,Other,Other,60.0,0,Consulting
+SAS,1,1,Other,Other,60.0,0,Other
+SDE-AWS CodeWhisperer,1,1,Other,Other,60.0,0,Technology
+SPA Student Assistant,1,1,Other,Other,60.0,0,Higher Education
+Sales and Trading Associate,1,1,Quant / Trading,Quant / Trading,90.0,0,Finance
+Senior Data Engineer,1,1,Software Engineering,Software Engineering,90.0,0,Healthcare / Biotech
+Senior Football Research Analyst,1,1,Quant / Trading,Quant / Trading,90.0,0,Sports Analytics
+Senior Market Research Analyst,1,1,Quant / Trading,Quant / Trading,90.0,0,Consulting
+Software Developer,1,1,Software Engineering,Software Engineering,90.0,0,Technology
+Software Engineer III (Data),1,1,Software Engineering,Software Engineering,90.0,0,Technology
+Software Engineering,1,1,Software Engineering,Software Engineering,90.0,0,Technology
+Sr Ai/ML Engineer,1,1,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Healthcare / Biotech
+Structurer,1,1,Other,Other,60.0,0,Finance
+Summer Technology Analyst,1,1,Other,Other,60.0,0,Finance
+TA Associates,1,1,Other,Other,60.0,0,Other
+Team Member,1,1,Other,Other,60.0,0,Government / Public Sector
+Trader/Quantitative Analyst,1,1,Quant / Trading,Quant / Trading,90.0,0,Finance
+Undergraduate Research Fellow,1,1,Other,Other,60.0,0,Healthcare / Biotech
+Undergraduate Researcher,1,1,Other,Other,60.0,0,Other
+AVP & Actuary,1,0,Other,Other,60.0,0,Other
+Actor/Writer/Producer,1,0,Other,Other,60.0,0,Other
+"Actuarial Advisor, Affordability Governance & Execution, Cigna",1,0,Other,Other,60.0,0,Other
+Actuarial Associate,1,0,Other,Other,60.0,0,Other
+Actuarial Senior Analyst,1,0,Other,Other,60.0,0,Healthcare / Biotech
+Adjunct Faculty,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Adjunct Professor, Business and Economics, Senior Advisor",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Advisory Data Scientist 360CRM,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Al Engineer,1,0,Other,Other,60.0,0,Other
+Algorithm Developer,1,0,Software Engineering,Software Engineering,90.0,0,Finance
+Analyst I,1,0,Other,Other,60.0,0,Other
+Analyst I - Data Science,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+"Analytics Manager, Trust and Safety",1,0,Other,Other,60.0,0,Technology
+Applied Scientist II,1,0,Academia / Research,Academia / Research,90.0,0,Technology
+Artificial Intelligence Fellow,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Assistant Professor Plant Sciences Dept.,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Assistant Professor of Information Science,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Assistant Professor of Marketing,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Assistant Professor of Statistics,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Assistant Professor, Assistant Professor",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Assistant Professor, Biostatistics and Bioinformatics",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Assistant Professor, Computer Science and Automation",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Assistant Professor, Department of Statistics and Data Sciences, University of Texas",1,0,Data Science / Machine Learning,Data Science / Machine Learning,25.0,1,Higher Education
+"Assistant Professor, Director of Graduate Admissions, Statistics",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Assistant Professor, Math",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Assistant Professor, Political Sciences",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Assistant Professor, Statistics and Mathematics",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Assistant Professor, Work and Organization Studies",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Assistant Teaching Professor, Computer Science",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Associate Brand Manager Intern,1,0,Other,Other,60.0,0,Higher Education
+Associate Professor and Director of Graduate Programs in Statistics,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Associate Professor in the Department of Statistics,1,0,Academia / Research,Academia / Research,25.0,1,Higher Education
+"Associate Professor, Biostatistics",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Associate Professor, Biostatistics & Bioinformatics",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Associate Professor, Decision Sciences",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Associate Professor, Mathematical Sciences",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Associate Professor, Statistics",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Associate Professor, University of Texas",1,0,Academia / Research,Academia / Research,25.0,1,Higher Education
+Associate Venture Technology Director,1,0,Other,Other,60.0,0,Research
+"Associate, Investment Underwriting",1,0,Other,Other,60.0,0,Finance
+"Associate, Quantitative and Derivative Strategies",1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+Asst. Prof.,1,0,Other,Other,60.0,0,Higher Education
+"B.M. (Mack) Rankin, Jr., Professor of Business Administration",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+BI Analyst,1,0,Other,Other,60.0,0,Other
+Baseball Operations Senior Analyst,1,0,Product / Business,Product / Business,90.0,0,Sports Analytics
+Basketball Operations Analyst,1,0,Product / Business,Product / Business,90.0,0,Higher Education
+Bioinformatician,1,0,Other,Other,60.0,0,Other
+Biostatistics MS Program,1,0,Biostatistics / Healthcare Analytics,Biostatistics / Healthcare Analytics,90.0,0,Higher Education
+Business Analysis,1,0,Other,Other,60.0,0,Other
+"Business Analyst, Global Lending Services",1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Other
+Business Intelligence Engineer II,1,0,Other,Other,60.0,0,Technology
+"Business Operations, Strategic Planning & Initiatives",1,0,Product / Business,Product / Business,90.0,0,Technology
+Carnival Cruise Lines,1,0,Other,Other,60.0,0,Other
+Chair of Statistical Bioinformatics Department,1,0,Other,Other,60.0,0,Higher Education
+Chief Operating Officer,1,0,Other,Other,60.0,0,Other
+China Postal Savings Bank Head Office,1,0,Other,Other,60.0,0,Finance
+Clinical Professor - Decision Sciences and MIS,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Clinical Professor, Decision Sciences and MIS",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Co-Founder & CTO,1,0,Other,Other,60.0,0,Healthcare / Biotech
+Co-Founder and CTO,1,0,Other,Other,60.0,0,Other
+Co-Founder and Director of Research and Development,1,0,Other,Other,60.0,0,Other
+"Co-Founder, Quantitative Portfolio Manager, and Head of Quantitative Trading",1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+College of Medicine MD/Ph.D. Program,1,0,Graduate Study,Graduate Study,25.0,1,Higher Education
+Computer Vision Engineer,1,0,Other,Other,60.0,0,Other
+Contributor and PM Interview Coach,1,0,Product / Business,Product / Business,90.0,0,Other
+Convenor and Senior Fellow,1,0,Other,Other,60.0,0,Other
+Customer Success Consultant,1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+"Data Analyst, China Petroleum Finance Co.",1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Finance
+Data Consultant,1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+Data Mining Engineer,1,0,Other,Other,60.0,0,Other
+Data Product Associate,1,0,Other,Other,60.0,0,Other
+Data Science,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Data Science Advisor,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Data Science Analyst,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Consulting
+Data Science Associate,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Data Science Intern,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Data Science Lead,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Research
+Data Science Specialist,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Consulting
+Data Scientist Associate,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Data Scientist Content Manager,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Data Scientist I,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+"Data Scientist I, II",1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Healthcare / Biotech
+Data Scientist Manager,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Data Scientist(QAS),1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+"Data Scientist, Applied Research",1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+"Data Scientist, Machine Learning",1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Healthcare / Biotech
+Data Scientist/Sr. Consultant,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Consulting
+Deep Learning Engineer,1,0,Other,Other,60.0,0,Other
+Digital Chip Design Engineer,1,0,Other,Other,60.0,0,Other
+Director of Commercial Services,1,0,Other,Other,60.0,0,Other
+Director of Engineering,1,0,Other,Other,60.0,0,Other
+Director of Finance,1,0,Other,Other,60.0,0,Finance
+Director of Marketing Science,1,0,Other,Other,60.0,0,Other
+Director of Product,1,0,Other,Other,60.0,0,Media
+"Director, Commodity Trading",1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+"Director, Health Economics and Outcomes Research",1,0,Other,Other,60.0,0,Healthcare / Biotech
+Economist,1,0,Other,Other,60.0,0,Government / Public Sector
+Elections Analyst,1,0,Other,Other,60.0,0,Media
+Engineering Manager,1,0,Other,Other,60.0,0,Technology
+Expert Engagement Manager,1,0,Other,Other,60.0,0,Consulting
+Faculty,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Field Consultant,1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+Financial Manager,1,0,Other,Other,60.0,0,Finance
+Fixed Income Investment Analyst,1,0,Other,Other,60.0,0,Finance
+Founder,1,0,Other,Other,60.0,0,Other
+Founder ParkFit,1,0,Other,Other,60.0,0,Other
+Founder in Residence,1,0,Other,Other,60.0,0,Other
+Founding Partner & Portfolio Manager,1,0,Finance / Banking,Finance / Banking,90.0,0,Government / Public Sector
+General Manager,1,0,Other,Other,60.0,0,Other
+Google,1,0,Other,Other,25.0,1,Technology
+Graduate Quantitative Trader,1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+"Graduate Research Assistant, University of Texas",1,0,Other,Other,60.0,0,Higher Education
+Grassroots Fundraising Analyst,1,0,Other,Other,60.0,0,Government / Public Sector
+Growth Lead,1,0,Product / Business,Product / Business,90.0,0,Other
+"Growth Team Lead, Lightning Market, Bungaejangter, Inc.",1,0,Product / Business,Product / Business,90.0,0,Other
+Head of Biostatistics,1,0,Biostatistics / Healthcare Analytics,Biostatistics / Healthcare Analytics,90.0,0,Healthcare / Biotech
+Head of Data,1,0,Other,Other,60.0,0,Other
+Head of Data Science,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Hortifrut SA (HF),1,0,Other,Other,60.0,0,Other
+IQVIA,1,0,Other,Other,60.0,0,Other
+IT Consultant,1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+"Indo-Pacific Field Consultant, Impl. Project, Okinawa, Japan, ; Data Science Graduate Student",1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Higher Education
+Infotech Consulting,1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+Instructor,1,0,Other,Other,60.0,0,Higher Education
+Instructor of Mathematics,1,0,Other,Other,60.0,0,Higher Education
+Interim Vice Chancelor for Research and Innovation,1,0,Other,Other,60.0,0,Higher Education
+"Investment Banking Senior Associate, FIG, Sponsor Representative",1,0,Finance / Banking,Finance / Banking,90.0,0,Finance
+Investment Fellow,1,0,Other,Other,60.0,0,Finance
+Investment Management Associate,1,0,Other,Other,60.0,0,Finance
+JD Candidate,1,0,Other,Other,60.0,0,Higher Education
+James L. and Elizabeth M. Vincent Professor of Civil and Environmental Engineering,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Lawrence Livermore National Laboratory,1,0,Other,Other,60.0,0,Research
+Lead Data Science Consultant,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Consulting
+Lead Data Scientist & Technology Head,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Consulting
+Lead Rick Adjustment Consultant,1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Media
+"Lecturer (Assistant Professor), Biomathematics, Imperial College London, Associate Research Scientist",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Lecturer in Statistical Modelling for Networks & Structured Data,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Legal Fellow,1,0,Other,Other,60.0,0,Higher Education
+Legal Intern,1,0,Other,Other,60.0,0,Other
+Litigation Associate,1,0,Other,Other,60.0,0,Other
+LiveRamp,1,0,Other,Other,60.0,0,Other
+M&A Advisory Manager,1,0,Other,Other,60.0,0,Consulting
+MBA Candidate,1,0,Other,Other,60.0,0,Graduate Education
+MD-PhD Physician Scientist Training Program,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"MSS Student, MEng, Electrical Engineering and Computer Science",1,0,Other,Other,60.0,0,Higher Education
+"Machine Learning Engineer, Siri Understanding Team",1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Machine Learning LDP Analyst,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Government / Public Sector
+Machine Learning Neurophysiologist,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Manager and President,1,0,Other,Other,60.0,0,Other
+Manager of Analytics,1,0,Other,Other,60.0,0,Sports Analytics
+"Manager, Advanced Analytic Testing",1,0,Other,Other,60.0,0,Other
+"Manager, Tech Ops",1,0,Other,Other,60.0,0,Technology
+Marketing Data Science Intern,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+"Marketing Science, APAC Gaming",1,0,Other,Other,60.0,0,Technology
+Mathematical Statistician (Biomedical),1,0,Academia / Research,Academia / Research,90.0,0,Healthcare / Biotech
+Medical Resident,1,0,Other,Other,60.0,0,Healthcare / Biotech
+Medical Student,1,0,Other,Other,60.0,0,Healthcare / Biotech
+"Meituan, Beijing, China",1,0,Other,Other,60.0,0,Other
+Member,1,0,Other,Other,60.0,0,Higher Education
+NLP Algorithm Engineer,1,0,Other,Other,60.0,0,Other
+Noah Harding Assistant Professor of Statistics,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Operations,1,0,Product / Business,Product / Business,90.0,0,Other
+Operations Campus Analyst,1,0,Product / Business,Product / Business,90.0,0,Other
+Ph.D. (Finance),1,0,Other,Other,60.0,0,Higher Education
+"Ph.D. Program, Agricultural and Resource Economics",1,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+"Ph.D. Program, Industrial Engineering",1,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+"Ph.D. Program, Real Estate/Finance",1,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+"Ph.D. Program, Research Assistant",1,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+"Ph.D. Program, Statistics and Data Sciences, The University of Texas",1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Higher Education
+"Ph.D. Program, Statistics, UC Santa Barbara",1,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+"Ph.D. Program, Statistics, UCLA",1,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+Ph.D. Student in Marketing (Consumer Behavior),1,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+Ph.D. Student in Statistics,1,0,Graduate Study,Graduate Study,90.0,0,Other
+"Ph.D. Student, Political Science",1,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+"PhD Candidate, Biostatistics",1,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+"PhD Student, Statistics",1,0,Graduate Study,Graduate Study,90.0,0,Graduate Education
+"PhD Student, University of Toronto",1,0,Graduate Study,Graduate Study,25.0,1,Graduate Education
+PhD candidate in Electrical Engineering and Computer Science,1,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+"Physical Therapist, Haywoods Lodge, Assisted Living and Retirement Homes",1,0,Other,Other,60.0,0,Other
+Portfolio Management Analyst,1,0,Finance / Banking,Finance / Banking,90.0,0,Finance
+"Portfolio Manager, Researcher",1,0,Finance / Banking,Finance / Banking,90.0,0,Finance
+Post Doc Researcher,1,0,Other,Other,60.0,0,Other
+"Postdoctoral Associate, Biostatistics",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Postdoctoral Fellow, Biostatistics",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Postdoctoral Fellow, Department of Statistics and Data Sciences, University of Texas",1,0,Data Science / Machine Learning,Data Science / Machine Learning,25.0,1,Higher Education
+Postdoctoral Research Associate,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Postdoctoral Scholar,1,0,Academia / Research,Academia / Research,90.0,0,Research
+Principal Biostatistician,1,0,Academia / Research,Academia / Research,90.0,0,Healthcare / Biotech
+Principal Clinical Data Scientist,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Healthcare / Biotech
+Principal Investigator,1,0,Other,Other,60.0,0,Other
+"Principal Investigator, Machine Learning and Statistical Modeling",1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Research
+Principal Scientist,1,0,Academia / Research,Academia / Research,90.0,0,Other
+Principal Statistician,1,0,Academia / Research,Academia / Research,90.0,0,Other
+"Product Manager, YouTube Ads",1,0,Product / Business,Product / Business,90.0,0,Technology
+Product Science Lead,1,0,Other,Other,60.0,0,Other
+Product Sr. Analyst,1,0,Other,Other,60.0,0,Other
+Professor and Chair,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Professor, Biostatistics",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Professor, Dept. of Plant Biology",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Professor, Director, Quantitative Life Science Initiative",1,0,Quant / Trading,Quant / Trading,90.0,0,Higher Education
+"Professor, Econometrics and Statistics",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Program Director,1,0,Other,Other,60.0,0,Other
+Program Specialist,1,0,Other,Other,60.0,0,Finance
+"Quantitative Analyst Intern, Apex Analytix",1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+Quantitative Analytics Specialist,1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+Quantitative Associate,1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+Quantitative Research Associates,1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+"Quantitative Researcher and Developer, Abu Dhabi Investment Authority, AIDA",1,0,Software Engineering,Software Engineering,90.0,0,Higher Education
+"Quantitative Researcher, Jump Trading",1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+Quantitative Researcherm Federal Reserve Bank of Atlanta,1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+Quantitative Risk Analyst,1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+R&D Data Scientist,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Radiology Residency Program,1,0,Other,Other,60.0,0,Higher Education
+Research Associate in GeoAl,1,0,Other,Other,60.0,0,Research
+"Research Associate, Data Science",1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Research
+Research Engineer,1,0,Other,Other,60.0,0,Technology
+Research Scientist ML,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Finance
+Research Statistician Developer,1,0,Software Engineering,Software Engineering,90.0,0,Other
+Research Technician II,1,0,Other,Other,60.0,0,Higher Education
+Research/Teaching Assistant,1,0,Other,Other,60.0,0,Higher Education
+Resident Physician,1,0,Other,Other,60.0,0,Higher Education
+Risk Analyst,1,0,Other,Other,60.0,0,Finance
+Robert and Sara Lumpkins Associate Professor in Applied and Computational Mathematics and Statistics,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Rotational Analyst,1,0,Other,Other,60.0,0,Other
+SAS Institute,1,0,Other,Other,60.0,0,Research
+Senior AI?ML Engineer,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Finance
+Senior Actuarial Associate,1,0,Other,Other,60.0,0,Other
+"Senior Associate Consultant, Bain & Company in Boston",1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+Senior Associate Data Science,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Consulting
+Senior Associate Data Scientist,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Finance
+Senior Bioinformatics Scientist,1,0,Academia / Research,Academia / Research,90.0,0,Other
+"Senior Biostatistician, Biogen, ; Doctoral Researcher",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Senior Data Scientist-Growth Research and Strategy,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Senior Director of Data Science for the San Antonio Spurs,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Sports Analytics
+"Senior Director, Data Science",1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Finance
+Senior HR Reporting Analyst,1,0,Other,Other,60.0,0,Other
+"Senior High Yield Analyst, Broadcasting, Outdoors, & Theaters",1,0,Other,Other,60.0,0,Finance
+Senior Investment Associate,1,0,Other,Other,60.0,0,Finance
+Senior Lecturer,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Senior Machine Learning Engineer,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+"Senior Manager, Data Science",1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Finance
+"Senior Manager, Tech Lead",1,0,Other,Other,60.0,0,Technology
+"Senior Policy Associate, Acumen",1,0,Other,Other,60.0,0,Other
+Senior Quantitative Analyst,1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+Senior Quantitative Data Analyst,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Healthcare / Biotech
+Senior Research Engineer,1,0,Other,Other,60.0,0,Technology
+"Senior Research Scientist, Applied Research",1,0,Academia / Research,Academia / Research,90.0,0,Technology
+Senior Researcher in Mind,1,0,Other,Other,60.0,0,Technology
+Senior Software Engineer,1,0,Software Engineering,Software Engineering,90.0,0,Finance
+Software Engineer Intern,1,0,Software Engineering,Software Engineering,90.0,0,Technology
+Sr. Analyst,1,0,Other,Other,60.0,0,Technology
+Sr. Associate,1,0,Other,Other,60.0,0,Other
+Sr. Biostatistician,1,0,Academia / Research,Academia / Research,90.0,0,Healthcare / Biotech
+Sr. Financial Analyst,1,0,Finance / Banking,Finance / Banking,90.0,0,Finance
+Sr. Machine Learning Scientist,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Other
+Sr. Manager,1,0,Other,Other,60.0,0,Consulting
+Sr. Quantitative User Experience Researcher,1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+Sr. Research Scientist,1,0,Academia / Research,Academia / Research,90.0,0,Technology
+Sr. Scientist,1,0,Academia / Research,Academia / Research,90.0,0,Healthcare / Biotech
+"Staff Data Scientist, Machine Learning",1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Technology
+Staff Product Manager,1,0,Product / Business,Product / Business,90.0,0,Other
+Staff Scientist,1,0,Academia / Research,Academia / Research,90.0,0,Other
+Staff Solution Architect,1,0,Other,Other,60.0,0,Technology
+Statistical Consultant,1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Consulting
+Statistical Modeller,1,0,Other,Other,60.0,0,Other
+Statistical Programmer,1,0,Other,Other,60.0,0,Other
+"Statistician Mathematical Research, Wright-Patterson Air Force Base",1,0,Academia / Research,Academia / Research,90.0,0,Research
+"Statistician, Program Manager",1,0,Product / Business,Product / Business,90.0,0,Other
+Stay,1,0,Other,Other,60.0,0,Other
+Strategy and Business Operations,1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Other
+Strategy and Customer Insights Manager,1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Technology
+"Strategy, ByteDance, Beijing China",1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Technology
+Sustainable Finance Consultant,1,0,Consulting / Strategy,Consulting / Strategy,90.0,0,Finance
+Synchrono Group,1,0,Other,Other,60.0,0,Other
+Tax Associate,1,0,Other,Other,60.0,0,Other
+Teaching Assistant Professor,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+"Teaching Assistant, Department of Statistics, University of Illinois",1,0,Other,Other,25.0,1,Higher Education
+Technical Program Manager,1,0,Product / Business,Product / Business,90.0,0,Technology
+"Technical Research Fellow, Sust Global, ; Ph.D. Program",1,0,Graduate Study,Graduate Study,90.0,0,Higher Education
+Technical Solutions Analyst,1,0,Other,Other,60.0,0,Other
+"Tenure Track Investigator, Biostatistics Branch, NCI/DCEG",1,0,Biostatistics / Healthcare Analytics,Biostatistics / Healthcare Analytics,90.0,0,Healthcare / Biotech
+Tenure-Track Assistant Professor,1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Trader Team Lead,1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+Transaction Analyst,1,0,Other,Other,60.0,0,Other
+University of Michigan-Rackham Graduate School,1,0,Other,Other,25.0,1,Higher Education
+VISA,1,0,Other,Other,60.0,0,Other
+VP Applied Statistics,1,0,Other,Other,60.0,0,Other
+VP Bioinformatics,1,0,Other,Other,60.0,0,Other
+"VeraSci, Raleigh, NC",1,0,Other,Other,60.0,0,Other
+Vice Chairman,1,0,Other,Other,60.0,0,Finance
+"Vice President, Head of Biometrics",1,0,Biostatistics / Healthcare Analytics,Biostatistics / Healthcare Analytics,90.0,0,Healthcare / Biotech
+"Vice Provost for Academic Affairs, and Professor of Statistics and Applied Mathematics, University of California",1,0,Academia / Research,Academia / Research,90.0,0,Higher Education
+Warren Alper Postdoctoral Fellow in AI,1,0,Data Science / Machine Learning,Data Science / Machine Learning,90.0,0,Research
+Wells Fargo,1,0,Other,Other,60.0,0,Consulting
+Winston Prep School,1,0,Other,Other,60.0,0,Higher Education
+XVA Quantitative Research,1,0,Quant / Trading,Quant / Trading,90.0,0,Finance
+YouTube,1,0,Other,Other,60.0,0,Other

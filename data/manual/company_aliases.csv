@@ -1,0 +1,25 @@
+raw_company,clean_company,confidence_score
+Facebook,Meta,100
+Meta Platforms,Meta,100
+Google LLC,Google,100
+Alphabet,Google,90
+Amazon.com,Amazon,100
+Amazon Web Services,AWS,95
+AWS,AWS,100
+The Boston Consulting Group,Boston Consulting Group,100
+BCG,Boston Consulting Group,100
+(BCG),Boston Consulting Group,100
+Bain,Bain & Company,100
+JPMorgan,JPMorgan Chase,100
+JP Morgan,JPMorgan Chase,100
+J.P. Morgan,JPMorgan Chase,100
+JPMorgan Chase & Co.,JPMorgan Chase,100
+Blackrock,BlackRock,100
+Goldman,Goldman Sachs,95
+Goldman Sachs Group,Goldman Sachs,100
+Bloomberg LP,Bloomberg,100
+Palantir,Palantir Technologies,95
+Coinbase Global,Coinbase,95
+McKinsey,McKinsey & Company,100
+McKinsey and Company,McKinsey & Company,100
+Morgan Stanley & Co.,Morgan Stanley,100

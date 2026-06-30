@@ -1,0 +1,11 @@
+role,role_category,role_function,role_seniority,career_path,confidence_score
+Analyst,Other,Other,Associate / Analyst,Other,35
+Associate,Other,Other,Associate / Analyst,Other,35
+Director,Other,Other,VP / Director,Other,35
+Vice President,Other,Other,VP / Director,Other,35
+Manager,Other,Other,Senior / Manager,Other,35
+Investment Analyst,Finance / Banking,Finance / Banking,Associate / Analyst,Finance / Investment,75
+Fixed Income Analyst,Finance / Banking,Finance / Banking,Associate / Analyst,Finance / Investment,85
+Actuarial Analyst,Finance / Banking,Finance / Banking,Associate / Analyst,Finance / Investment,75
+Research Assistant,Academia / Research,Academia / Research,Associate / Analyst,Academia / Research,65
+Intern,Other,Other,Student / Trainee,Other,30
