@@ -1,8 +1,8 @@
 # Duke Career Atlas
 
-Duke Career Atlas is a local Python data pipeline and Streamlit dashboard for exploring Duke Statistical Science alumni outcomes. It turns a raw alumni CSV into cleaned, anonymized, career-planning datasets for an incoming Duke student interested in statistics, CS, AI, finance, quant, data science, product, and internships.
+Duke Career Atlas is a local Python advising product for Duke Statistical Science career planning. The main experience is: tell the app who you are, and it gives you a practical Duke-specific career plan using curated Duke courses, skill requirements, deterministic fit logic, and alumni evidence when available.
 
-The project is intentionally local-first: raw data stays in `data/raw/`, public-facing exports remove `source_name`, and the dashboard reads generated CSVs from `data/processed/`.
+The project is intentionally local-first: raw data stays in `data/raw/`, public-facing exports remove `source_name`, and student-facing advisor pages can run from the curated course data even when alumni pipeline outputs have not been generated yet.
 
 ## What It Produces
 
@@ -12,15 +12,12 @@ The pipeline creates three kinds of outputs:
 - Product-ready exploration datasets in `data/processed/`
 - Markdown and CSV summaries in `reports/`
 
-The Streamlit app uses those outputs to provide:
+The Streamlit app provides four pages:
 
-- Student Career Advisor recommendations from a short profile
-- Career path exploration
-- Career path scorecards
-- Path comparison for internship planning
-- Target company shortlist
-- Freshman action plan
-- Data review queue for records that need manual cleanup
+- `Advisor`: default student experience with intake, top recommendations, fit/readiness scores, missing skills, Duke courses, first project, 30-day plan, and alumni evidence summary.
+- `Course Plan`: semester/stage roadmap for one target career path, including courses, skills, projects, and actions.
+- `Path Details`: explanatory career-path reference with required skills, recommended skills, Duke courses, suggested projects, common roles/companies, and risks.
+- `Admin / Data Review`: maintainer-only review of exclusions and suspicious values from the alumni pipeline.
 
 ## Data Flow
 
@@ -50,7 +47,9 @@ The main workflow is:
 ```text
 career-atlas/
   app/
-    streamlit_app.py              # Local dashboard
+    streamlit_app.py              # Page routing
+    profile_forms.py              # Student intake forms
+    ui_components.py              # CSS and page render helpers
   data/
     raw/                          # Source CSV input
     manual/                       # Editable correction rules
@@ -114,23 +113,25 @@ The command reads `data/raw/duke_alumni_all.csv` and writes:
 - `reports/top_roles.csv`
 - `reports/top_skills.csv`
 
-## Run the Dashboard
+## Run the App
 
-Run the pipeline first, then start Streamlit:
+Start Streamlit:
 
 ```bash
 streamlit run app/streamlit_app.py
 ```
 
-The dashboard opens on the Student Career Advisor page. The older exploration views still use `data/processed/recent_undergrad_product_ready.csv`, which is the highest-confidence subset for product exploration.
+The app opens on the Advisor page with an example freshman profile rendered by default. `Advisor`, `Course Plan`, and `Path Details` use `data/curated/` and can run before alumni pipeline outputs exist. Alumni evidence degrades to `not available` when `data/processed/career_path_scorecards.csv` is missing.
+
+Run the pipeline first only when using `Admin / Data Review` or when you want alumni evidence summaries in the student pages.
 
 ## Run Tests
 
 ```bash
-pytest
+python -m pytest -q
 ```
 
-The tests cover taxonomy mapping, data cleaning, scoring, product-readiness filtering, and decision-mode exports. Unit tests are designed to run without requiring pre-generated CSV outputs.
+The tests cover taxonomy mapping, data cleaning, scoring, product-readiness filtering, advisor recommendations, course planning, career-path details, and decision-mode exports. Unit tests are designed to run without requiring pre-generated CSV outputs.
 
 ## Duke Course-to-Career Data Layer
 
@@ -183,9 +184,13 @@ pytest
 python scripts/run_pipeline.py
 ```
 
-## Student Career Advisor
+## Four-Page Product
 
-The project now includes a Student Career Advisor powered by deterministic Python logic in `src/career_atlas/advisor.py` and a Streamlit page in `app/streamlit_app.py`. It does not use an LLM chatbot. It turns a short student profile into ranked career-path recommendations.
+The app is intentionally no longer a broad data dashboard. The product pages are designed around student decisions.
+
+### Advisor
+
+The Student Career Advisor is powered by deterministic Python logic in `src/career_atlas/advisor.py`. It does not use an LLM chatbot. It turns a short student profile into ranked career-path recommendations.
 
 The advisor accepts:
 
@@ -210,7 +215,7 @@ The advisor returns a structured dictionary with:
 - 30-day action plan
 - alumni evidence from processed scorecards when available
 
-The Streamlit advisor page is the default app view and includes an example freshman profile so the workflow is visible immediately. Users can replace the example interests, skills, courses, preferred paths, and goals with their own profile.
+The Advisor page is the default app view and includes an example freshman profile so the workflow is visible immediately. Users can replace the example interests, skills, courses, preferred paths, and goals with their own profile and submit the form.
 
 Scoring is intentionally simple and capped at 100 points:
 
@@ -240,7 +245,30 @@ report = build_advisor_report(profile)
 
 The engine uses `data/curated/` course-skill and course-career mappings for skills, missing-skill analysis, and course recommendations. It uses `data/processed/career_path_scorecards.csv` for alumni evidence when the pipeline has been run. Recommendations remain directional and should not be treated as objective career assignment or official academic advising.
 
-Course recommendations prioritize missing required skills before missing recommended skills. Within those groups, the advisor sorts by academic-year stage fit and course-career relevance. The advisor data tables are cached in memory through `AdvisorData` so repeated report generation does not reload every CSV on each helper call.
+Course recommendations prioritize missing required skills before missing recommended skills. Course-plan ranking then uses requirement priority score, academic-stage fit, and course-career relevance score. This keeps plans focused on path-specific foundations before generic exploratory resources. The advisor data tables are cached in memory through `AdvisorData` so repeated report generation does not reload every CSV on each helper call.
+
+### Course Plan
+
+`build_course_plan(profile, career_path)` returns an explainable stage plan with:
+
+- `freshman_fall`
+- `freshman_spring`
+- `freshman_summer`
+- `sophomore_fall`
+- `sophomore_spring`
+- `sophomore_summer`
+- `junior_fall`
+- `junior_spring`
+
+Each stage includes recommended courses, skills, a project, and action items. Completed courses are excluded from future recommendations.
+
+### Path Details
+
+`build_career_path_details(career_path)` returns an explanatory view of one path: what it means, required and recommended skills, Duke courses, suggested projects, alumni evidence, common companies/roles, top alumni skills, and limitations.
+
+### Admin / Data Review
+
+`Admin / Data Review` is for maintainers. It requires pipeline outputs in `data/processed/` and `data/review/`. Student-facing pages do not require those files.
 
 After `pip install -e .`, package imports should work from the project root without setting `PYTHONPATH` manually:
 
@@ -296,13 +324,14 @@ The cleaned public dataset does not expose `source_name`. Each record receives a
 - Many raw rows still lack both company and role, which limits reliable industry and path inference.
 - Taxonomy is heuristic and should be treated as directional, not authoritative.
 - Manual CSV quality matters because aliases and overrides directly affect product-ready exports.
-- The dashboard is an MVP for local exploration, not a deployed multi-user product.
+- The app is an MVP for local advising, not a deployed multi-user product.
 - Scores are useful for prioritization but should not be interpreted as exact employment probabilities.
+- Alumni evidence may be unavailable until `python scripts/run_pipeline.py` has been run.
 
 ## Recommended Next Improvements
 
 - Add a small fixture-based pipeline integration test that writes all outputs into a temporary directory.
 - Add validation for manual CSV schemas and malformed confidence scores.
 - Track quality metrics over time so manual cleanup progress is visible.
-- Add dashboard filters for confidence source and exclusion reason.
+- Add Admin / Data Review filters for confidence source and exclusion reason.
 - Document source-data refresh steps once the raw data collection workflow is stable.
